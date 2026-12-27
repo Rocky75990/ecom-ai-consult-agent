@@ -1,0 +1,25 @@
+【商品名称】
+品名：绿联 10 合 1 USB-C 扩展坞
+
+【型号与品牌】
+型号：CM498
+品牌：UGREEN 绿联
+
+【核心参数】
+主机接口：USB-C
+视频输出：HDMI 2.0，最高 4K 60Hz
+USB 接口：2 个 USB-A 3.2 Gen1（5Gbps）+ 1 个 USB-C 3.2 Gen1（5Gbps）
+读卡器：SD 3.0 与 TF 3.0 卡槽
+网口：千兆以太网 RJ45
+音频口：3.5mm 耳机孔
+供电：USB-C PD 100W 输入（扩展坞自身占用约 15W）
+材质：铝合金外壳
+线长：约 18cm
+重量：约 125g
+
+【兼容与使用】
+兼容系统：Windows、macOS、Linux、部分 Android 设备
+使用提示：视频输出需要主机 USB-C 口支持 DisplayPort Alt Mode
+
+【包装清单】
+扩展坞、说明书、保修卡、包装盒

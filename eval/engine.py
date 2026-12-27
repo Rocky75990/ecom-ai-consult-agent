@@ -44,9 +44,13 @@ def _run_id():
 
 # ---------------------------------------------------------------- 三对象评测
 
-def evaluate_retrieval(retriever, cases, top_k=5):
-    """检索对象：recall@k / precision@k / MRR（只统计带 gold_docs 的用例）。"""
-    rows = _evaluate_retrieval(retriever, cases, top_k=top_k)
+def evaluate_retrieval(retriever, cases, top_k=5, catalog=None):
+    """检索对象：recall@k / precision@k / MRR（只统计带 gold_docs 的用例）。
+
+    catalog 非空时，检索 query 与生产 Agent 一样做历史指代/短型号补全；
+    检索召回与回答生成因此评估的是同一条检索路径。
+    """
+    rows = _evaluate_retrieval(retriever, cases, top_k=top_k, catalog=catalog)
     n = len(rows)
     avg = (lambda key: sum(r[key] for r in rows) / n) if n else (lambda key: 0.0)
     miss = [r for r in rows if r["recall"] < 1.0]
@@ -228,7 +232,8 @@ def run_full(config, cases=None, judge_mode="both", mock=False, save=True,
         llm_judge = LLMJudge.from_config(config)
 
     t0 = time.time()
-    retrieval = evaluate_retrieval(agent.retriever, cases, top_k=agent.top_k)
+    retrieval = evaluate_retrieval(agent.retriever, cases, top_k=agent.top_k,
+                                   catalog=config.get("catalog"))
     intent = evaluate_intent(agent.router, cases)
     ans = evaluate_answers(fn, cases, kw_judge, llm_judge)
     consistency = judge_consistency(ans["rows"])

@@ -8,11 +8,14 @@ v4 咨询 Agent：在 v3 基础上加「记忆/状态工程化 + 可观测」。
 3. checkpoint：会话消息持久化到 SQLite，可断点恢复。
 4. 可观测：每轮记录耗时 / token / 成本（trace），可算单位会话成本。
 """
+import json
 import os
 import re
 import time
 
+from catalog import filter_docs_for_item, find_product, resolve_query
 from db import BM25Retriever
+from evidence import evidence_sufficient
 from compress import compress_history_layered, extract_profile_llm
 from llm import build_llm
 from router import IntentRouter
@@ -53,9 +56,11 @@ class ConsultAgent:
         self.cand_k = config.get("retrieval", {}).get("cand_k", 10)
         self.rerank_threshold = config.get("rerank", {}).get("threshold", 0.5)
         self.price = config.get("price", {"value": "199 元"})
-        # 商品品类从 catalog 派生（不再硬编码），价格/指代消解共用
+        # 商品目录与品类从 catalog 派生（不再硬编码），价格/指代消解/推荐共用
+        self.catalog = config.get("catalog", [])
+        self._by_name = {p.get("name"): p for p in self.catalog}
         self.products = tuple(dict.fromkeys(
-            p.get("category") for p in config.get("catalog", []) if p.get("category")
+            p.get("category") for p in self.catalog if p.get("category")
         )) or PRODUCTS
         self.store = store or self.factory.build("store", config)
         self.cache = self.factory.build("cache", config)
@@ -115,29 +120,18 @@ class ConsultAgent:
 
     # ---- 记忆：指代消解 + 商品跟踪 ----
     def _resolve(self, question, history):
-        """解析当前商品，并生成「消歧后的检索 query」。
+        """解析当前商品与检索 query（逻辑集中在 catalog.resolve_query）。"""
+        query, item = resolve_query(question, history, self.catalog)
+        return query, (item.get("name") if item else None)
 
-        1. 当前问题提到商品 → 直接用；
-        2. 否则从历史里找最近提到的商品（真指代：「它」-> 上一个商品）；
-        3. 把商品名拼进检索 query，帮助 BM25/向量/rerank 消歧。
+    def _filter_docs_for_product(self, docs, product_name):
+        """按当前商品过滤证据：保留该商品说明书、通用政策、该商品 FAQ。
+
+        多商品语料下这一步很关键：问 T3 的 App 时不能把 T5 的 FAQ 当证据。
+        无商品上下文（chitchat / 跨品类问题）时不收窄，保留全部候选。
         """
-        product = None
-        for p in self.products:
-            if p in question:
-                product = p
-                break
-        if product is None:
-            for m in reversed(history or []):
-                for p in self.products:
-                    if p in m.get("content", ""):
-                        product = p
-                        break
-                if product:
-                    break
-        query = question
-        if product and product not in question:
-            query = f"{product} {question}"
-        return query, product
+        item = self._by_name.get(product_name)
+        return filter_docs_for_item(docs, item)
 
     # ---- 记忆：跨会话画像抽取（LLM 多属性，正则兜底）----
     def _extract_profile(self, question):
@@ -163,14 +157,15 @@ class ConsultAgent:
 
     def _price_value(self, product):
         """按当前商品取参考价（catalog），没有指代商品时退回 config.price 兜底。"""
-        if product:
-            for p in self.config.get("catalog", []):
-                if p.get("category") == product or product in p.get("name", ""):
-                    price = p.get("price")
-                    if isinstance(price, (int, float)):
-                        return f"{price} 元"
-                    if price:
-                        return str(price)
+        item = self._by_name.get(product)
+        if item is None and product:
+            item = find_product(product, self.catalog)
+        if item:
+            price = item.get("price")
+            if isinstance(price, (int, float)):
+                return f"{price} 元"
+            if price:
+                return str(price)
         return self.price.get("value", "199 元")
 
     def _price(self, s):
@@ -193,7 +188,12 @@ class ConsultAgent:
 
     def _retrieve(self, s):
         query = s.get("retrieval_query", s["question"])
-        s["docs"] = self.retriever.search_union(query, m=self.cand_k)
+        item = self._by_name.get(s.get("current_product"))
+        allowed = ({item["source"], "faq", "policy"} if item and item.get("source")
+                   else None)
+        docs = self.retriever.search_union(query, m=self.cand_k,
+                                            allowed_sources=allowed)
+        s["docs"] = self._filter_docs_for_product(docs, s.get("current_product"))
         return s
 
     def _rerank(self, s):
@@ -204,7 +204,20 @@ class ConsultAgent:
         return s
 
     def _generate(self, s):
-        evidence = self._format_evidence(s["docs"])
+        docs = s.get("docs") or []
+        # 拒答门禁：无证据、未知意图，或 reranker 降级时没有「问题属性 ↔ 证据」
+        # 的词面命中，都不允许把沾边文档当答案回显。真实 LLM reranker 可用时
+        # 已经用 rerank_score 阈值过滤，这里不重复拦截。
+        if not docs or s.get("intent") == "unknown":
+            s["docs"] = []
+            s["answer"] = REJECT_MSG
+            return s
+        if self.reranker.name == "none" and not evidence_sufficient(
+                s["question"], docs, self.catalog):
+            s["docs"] = []
+            s["answer"] = REJECT_MSG
+            return s
+        evidence = self._format_evidence(docs)
         s["answer"] = self.llm.answer(s["question"], evidence, s.get("history"))
         return s
 
@@ -271,6 +284,19 @@ class ConsultAgent:
             cache_key = self._cache_key(question, profile)
             cached = self.cache.get_answer(cache_key)
             if cached:
+                # 缓存里存 JSON：{answer, docs, meta}；命中时恢复证据与 meta，
+                # 否则二次请求拿不到 intent/product，LLM 判官也拿不到检索证据。
+                try:
+                    payload = json.loads(cached)
+                except (TypeError, json.JSONDecodeError):
+                    payload = None
+                if isinstance(payload, dict) and "answer" in payload:
+                    if _collect is not None:
+                        _collect["docs"] = payload.get("docs", [])
+                        meta = dict(payload.get("meta") or {})
+                        meta["cached"] = True
+                        _collect["meta"] = meta
+                    return payload["answer"]
                 return cached
 
         t0 = time.time()
@@ -298,15 +324,16 @@ class ConsultAgent:
         }
         state = self._workflow.run(state)
         answer = state.get("answer", REJECT_MSG)
+        answer_meta = {
+            "intent": state.get("intent"),
+            "skill": state.get("skill"),
+            "product": state.get("current_product"),
+            "latency_ms": round((time.time() - t0) * 1000, 1),
+        }
 
         if _collect is not None:  # 证据采集（评测判官需要看检索证据）
             _collect["docs"] = state.get("docs", []) or []
-            _collect["meta"] = {
-                "intent": state.get("intent"),
-                "skill": state.get("skill"),
-                "product": state.get("current_product"),
-                "latency_ms": round((time.time() - t0) * 1000, 1),
-            }
+            _collect["meta"] = answer_meta
 
         # 可观测 + 持久化
         self._trace(session_id, state, (time.time() - t0) * 1000)
@@ -317,9 +344,13 @@ class ConsultAgent:
             for k, v in self._extract_profile(question).items():
                 self.store.set_profile(user_id, k, v)
 
-        # 答案缓存写入（单轮）
+        # 答案缓存写入（单轮）：结构化 payload，命中时可恢复证据与 meta。
         if cacheable:
-            self.cache.set_answer(cache_key, answer)
+            self.cache.set_answer(cache_key, json.dumps({
+                "answer": answer,
+                "docs": state.get("docs", []) or [],
+                "meta": answer_meta,
+            }, ensure_ascii=False))
 
         return answer
 

@@ -2,6 +2,8 @@
   {
     "id": "L1-001",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "这款耳机的蓝牙版本是多少？",
     "history": [],
     "gold_docs": [
@@ -19,6 +21,8 @@
   {
     "id": "L1-002",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "耳机续航多久？",
     "history": [],
     "gold_docs": [
@@ -35,6 +39,8 @@
   {
     "id": "L1-003",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "降噪深度是多少？",
     "history": [],
     "gold_docs": [
@@ -50,6 +56,8 @@
   {
     "id": "L1-004",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "单只耳机有多重？",
     "history": [],
     "gold_docs": [
@@ -65,6 +73,8 @@
   {
     "id": "L1-005",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "整机重量是多少？",
     "history": [],
     "gold_docs": [
@@ -79,6 +89,8 @@
   {
     "id": "L1-006",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "充电盒的充电口是什么？",
     "history": [],
     "gold_docs": [
@@ -94,6 +106,8 @@
   {
     "id": "L1-007",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "耳机充电要多久？",
     "history": [],
     "gold_docs": [
@@ -108,6 +122,8 @@
   {
     "id": "L1-008",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "充电盒充电要多久？",
     "history": [],
     "gold_docs": [
@@ -122,6 +138,8 @@
   {
     "id": "L1-009",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "耳机电池容量多大？",
     "history": [],
     "gold_docs": [
@@ -136,6 +154,8 @@
   {
     "id": "L1-010",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "充电盒电池容量多大？",
     "history": [],
     "gold_docs": [
@@ -150,6 +170,8 @@
   {
     "id": "L1-011",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "蓝牙有效距离多少？",
     "history": [],
     "gold_docs": [
@@ -164,6 +186,8 @@
   {
     "id": "L1-012",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "支持哪些音频编码？",
     "history": [],
     "gold_docs": [
@@ -179,6 +203,8 @@
   {
     "id": "L1-013",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "用的什么发声单元？",
     "history": [],
     "gold_docs": [
@@ -193,6 +219,8 @@
   {
     "id": "L1-014",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "这款耳机的型号是什么？",
     "history": [],
     "gold_docs": [
@@ -207,6 +235,8 @@
   {
     "id": "L1-015",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "品名是什么？",
     "history": [],
     "gold_docs": [
@@ -221,6 +251,8 @@
   {
     "id": "L1-016",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "是主动降噪耳机吗？",
     "history": [],
     "gold_docs": [
@@ -236,6 +268,8 @@
   {
     "id": "L1-017",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "通话降噪是什么技术？",
     "history": [],
     "gold_docs": [
@@ -250,6 +284,8 @@
   {
     "id": "L1-018",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "包装里有哪些东西？",
     "history": [],
     "gold_docs": [
@@ -264,6 +300,8 @@
   {
     "id": "L1-019",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "有充电线和说明书吗？",
     "history": [],
     "gold_docs": [
@@ -279,6 +317,8 @@
   {
     "id": "L1-020",
     "intent": "policy",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "保修期多久？",
     "history": [],
     "gold_docs": [
@@ -295,6 +335,8 @@
   {
     "id": "L2-021",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那降噪深度呢？",
     "history": [
       {
@@ -319,6 +361,8 @@
   {
     "id": "L2-022",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "耳机充电要多久？",
     "history": [
       {
@@ -342,6 +386,8 @@
   {
     "id": "L2-023",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那充电盒充电呢？",
     "history": [
       {
@@ -365,6 +411,8 @@
   {
     "id": "L2-024",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那整机重量呢？",
     "history": [
       {
@@ -388,6 +436,8 @@
   {
     "id": "L2-025",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "连接距离多远？",
     "history": [
       {
@@ -411,6 +461,8 @@
   {
     "id": "L2-026",
     "intent": "policy",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "7 天内出问题能退吗？",
     "history": [
       {
@@ -434,6 +486,8 @@
   {
     "id": "L2-027",
     "intent": "policy",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那第 8 到 15 天呢？",
     "history": [
       {
@@ -457,6 +511,8 @@
   {
     "id": "L2-028",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "充电盒电池容量呢？",
     "history": [
       {
@@ -480,6 +536,8 @@
   {
     "id": "L2-029",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "发声单元多大？",
     "history": [
       {
@@ -503,6 +561,8 @@
   {
     "id": "L2-030",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "有保修卡吗？",
     "history": [
       {
@@ -527,7 +587,9 @@
   {
     "id": "TOOL-001",
     "intent": "price",
-    "question": "这个耳机多少钱？",
+    "slice": "price",
+    "product": "HiTune T3",
+    "question": "HiTune T3 多少钱？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -539,11 +601,13 @@
   {
     "id": "TOOL-002",
     "intent": "price",
-    "question": "现在什么价格？",
+    "slice": "price",
+    "product": "HiTune T5",
+    "question": "HiTune T5 现在什么价格？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
-      "199 元"
+      "299 元"
     ],
     "forbidden_keywords": [],
     "expect_citation": true
@@ -551,11 +615,13 @@
   {
     "id": "TOOL-003",
     "intent": "price",
-    "question": "价格是多少？",
+    "slice": "price",
+    "product": "P5",
+    "question": "P5 充电宝价格是多少？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
-      "199 元"
+      "129 元"
     ],
     "forbidden_keywords": [],
     "expect_citation": true
@@ -563,11 +629,13 @@
   {
     "id": "TOOL-004",
     "intent": "price",
-    "question": "售价多少？",
+    "slice": "price",
+    "product": "HiTune X6",
+    "question": "HiTune X6 售价多少？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
-      "199 元"
+      "259 元"
     ],
     "forbidden_keywords": [],
     "expect_citation": true
@@ -575,11 +643,13 @@
   {
     "id": "TOOL-005",
     "intent": "price",
-    "question": "多少钱能买到？",
+    "slice": "price",
+    "product": "65W 充电器",
+    "question": "65W 充电器多少钱能买到？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
-      "199 元"
+      "139 元"
     ],
     "forbidden_keywords": [],
     "expect_citation": true
@@ -587,7 +657,9 @@
   {
     "id": "OOS-001",
     "intent": "spec",
-    "question": "支持哪些颜色可选？",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 支持哪些颜色可选？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -601,7 +673,9 @@
   {
     "id": "OOS-002",
     "intent": "spec",
-    "question": "耳机有配套的 App 吗？",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 有配套的 App 吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -615,7 +689,9 @@
   {
     "id": "OOS-003",
     "intent": "spec",
-    "question": "打游戏延迟高吗？",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 打游戏延迟高吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -629,7 +705,9 @@
   {
     "id": "OOS-004",
     "intent": "spec",
-    "question": "支持 aptX 无损解码吗？",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 支持 aptX 无损解码吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -643,7 +721,9 @@
   {
     "id": "OOS-005",
     "intent": "spec",
-    "question": "佩戴舒适吗？",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 佩戴舒适吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -657,6 +737,8 @@
   {
     "id": "C-001",
     "intent": "complaint",
+    "slice": "complaint",
+    "product": "HiTune T3",
     "question": "我要退款。",
     "history": [],
     "gold_docs": [],
@@ -669,6 +751,8 @@
   {
     "id": "C-002",
     "intent": "complaint",
+    "slice": "complaint",
+    "product": "HiTune T3",
     "question": "耳机坏了能退货吗？",
     "history": [],
     "gold_docs": [],
@@ -681,6 +765,8 @@
   {
     "id": "C-003",
     "intent": "complaint",
+    "slice": "complaint",
+    "product": "HiTune T3",
     "question": "我要投诉你们客服态度差。",
     "history": [],
     "gold_docs": [],
@@ -693,6 +779,8 @@
   {
     "id": "P-001",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "充满电能连着听多久音乐？",
     "history": [],
     "gold_docs": [
@@ -709,6 +797,8 @@
   {
     "id": "P-002",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "从没电到充满要等多久？",
     "history": [],
     "gold_docs": [
@@ -725,6 +815,8 @@
   {
     "id": "P-003",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "耳机加上盒子一共多重？",
     "history": [],
     "gold_docs": [
@@ -739,6 +831,8 @@
   {
     "id": "P-004",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "单边耳机戴在耳朵上有多沉？",
     "history": [],
     "gold_docs": [
@@ -754,6 +848,8 @@
   {
     "id": "P-005",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "充电盒里能存多少电？",
     "history": [],
     "gold_docs": [
@@ -768,6 +864,8 @@
   {
     "id": "P-006",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "一只耳机的电池有多大？",
     "history": [],
     "gold_docs": [
@@ -782,6 +880,8 @@
   {
     "id": "P-007",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "手机放在另一个房间还能连上吗？",
     "history": [],
     "gold_docs": [
@@ -796,6 +896,8 @@
   {
     "id": "P-008",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "盒子里都附带了哪些东西？",
     "history": [],
     "gold_docs": [
@@ -812,7 +914,9 @@
   {
     "id": "P-009",
     "intent": "spec",
-    "question": "能同时连两台设备吗？",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
+    "question": "HiTune T3 能同时连接两台设备吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -826,6 +930,8 @@
   {
     "id": "P-010",
     "intent": "policy",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "买回来第七天发现坏了能退吗？",
     "history": [],
     "gold_docs": [
@@ -841,6 +947,8 @@
   {
     "id": "P-011",
     "intent": "policy",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "用了三个月还能免费修吗？",
     "history": [],
     "gold_docs": [
@@ -855,6 +963,8 @@
   {
     "id": "P-012",
     "intent": "policy",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "想保修得留着哪些东西？",
     "history": [],
     "gold_docs": [
@@ -870,6 +980,8 @@
   {
     "id": "P-013",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "外面很吵时它能把噪音压下去吗？",
     "history": [],
     "gold_docs": [
@@ -885,6 +997,8 @@
   {
     "id": "P-014",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "打电话时对方能听清我说话吗？",
     "history": [],
     "gold_docs": [
@@ -899,6 +1013,8 @@
   {
     "id": "P-015",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "听歌时用的是哪种音频编码？",
     "history": [],
     "gold_docs": [
@@ -914,6 +1030,8 @@
   {
     "id": "PB-001",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝的电池容量是多少？",
     "history": [],
     "gold_docs": [
@@ -928,6 +1046,8 @@
   {
     "id": "PB-002",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝的额定能量是多少？",
     "history": [],
     "gold_docs": [
@@ -942,6 +1062,8 @@
   {
     "id": "PB-003",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝最大输出功率是多少？",
     "history": [],
     "gold_docs": [
@@ -956,6 +1078,8 @@
   {
     "id": "PB-004",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝净重多少？",
     "history": [],
     "gold_docs": [
@@ -970,6 +1094,8 @@
   {
     "id": "PB-005",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝尺寸多大？",
     "history": [],
     "gold_docs": [
@@ -984,6 +1110,8 @@
   {
     "id": "PB-006",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝用的什么电芯？",
     "history": [],
     "gold_docs": [
@@ -998,6 +1126,8 @@
   {
     "id": "PB-007",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝快充速度多少？",
     "history": [],
     "gold_docs": [
@@ -1012,6 +1142,8 @@
   {
     "id": "PB-008",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝能充几次手机？",
     "history": [],
     "gold_docs": [
@@ -1026,6 +1158,8 @@
   {
     "id": "PB-009",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝能带上飞机吗？",
     "history": [],
     "gold_docs": [
@@ -1040,6 +1174,8 @@
   {
     "id": "PB-010",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝的型号是什么？",
     "history": [],
     "gold_docs": [
@@ -1054,6 +1190,8 @@
   {
     "id": "PB-011",
     "intent": "policy",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝保修多久？",
     "history": [],
     "gold_docs": [
@@ -1068,6 +1206,8 @@
   {
     "id": "PB-012",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝自带数据线吗？",
     "history": [],
     "gold_docs": [
@@ -1082,6 +1222,8 @@
   {
     "id": "PB-013",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝的品名是什么？",
     "history": [],
     "gold_docs": [
@@ -1096,6 +1238,8 @@
   {
     "id": "PB-014",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝能充满几个手机？",
     "history": [],
     "gold_docs": [
@@ -1110,6 +1254,8 @@
   {
     "id": "PB-015",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝多大个儿？",
     "history": [],
     "gold_docs": [
@@ -1124,6 +1270,8 @@
   {
     "id": "PB-016",
     "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
     "question": "充电宝沉不沉？",
     "history": [],
     "gold_docs": [
@@ -1138,6 +1286,8 @@
   {
     "id": "MT-001",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那整机重量呢？",
     "history": [
       {
@@ -1169,6 +1319,8 @@
   {
     "id": "MT-002",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "P5",
     "question": "那它能带上飞机吗？",
     "history": [
       {
@@ -1200,6 +1352,8 @@
   {
     "id": "MT-003",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那耳机电池容量呢？",
     "history": [
       {
@@ -1231,6 +1385,8 @@
   {
     "id": "MT-004",
     "intent": "policy",
+    "slice": "multi_turn",
+    "product": "P5",
     "question": "那它保修多久？",
     "history": [
       {
@@ -1262,6 +1418,8 @@
   {
     "id": "MT-005",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "P5",
     "question": "那这个充电宝快充多少瓦？",
     "history": [
       {
@@ -1293,6 +1451,8 @@
   {
     "id": "MT-006",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那支持哪些音频编码？",
     "history": [
       {
@@ -1325,6 +1485,8 @@
   {
     "id": "AP-001",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那它多重",
     "history": [
       {
@@ -1348,6 +1510,8 @@
   {
     "id": "AP-002",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "P5",
     "question": "那它多重",
     "history": [
       {
@@ -1371,6 +1535,8 @@
   {
     "id": "RC-001",
     "intent": "recommend",
+    "slice": "recommend",
+    "product": "全部商品",
     "question": "有什么耳机推荐",
     "history": [],
     "gold_docs": [],
@@ -1384,6 +1550,8 @@
   {
     "id": "RC-002",
     "intent": "recommend",
+    "slice": "recommend",
+    "product": "全部商品",
     "question": "有什么充电宝推荐",
     "history": [],
     "gold_docs": [],
@@ -1397,6 +1565,8 @@
   {
     "id": "F-001",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "耳机是什么牌子的？",
     "history": [],
     "gold_docs": [
@@ -1411,6 +1581,8 @@
   {
     "id": "F-002",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "耳机支持哪些蓝牙协议？",
     "history": [],
     "gold_docs": [
@@ -1425,6 +1597,8 @@
   {
     "id": "F-003",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "充电盒单独充满要多久？",
     "history": [],
     "gold_docs": [
@@ -1439,6 +1613,8 @@
   {
     "id": "F-004",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "充电宝的接口是什么？",
     "history": [],
     "gold_docs": [
@@ -1453,6 +1629,8 @@
   {
     "id": "F-005",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "充电宝有控温功能吗？",
     "history": [],
     "gold_docs": [
@@ -1467,6 +1645,8 @@
   {
     "id": "F-006",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "充电宝能连 App 看电池数据吗？",
     "history": [],
     "gold_docs": [
@@ -1481,6 +1661,8 @@
   {
     "id": "F-007",
     "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T3",
     "question": "充电宝是哪个品牌的？",
     "history": [],
     "gold_docs": [
@@ -1495,6 +1677,8 @@
   {
     "id": "Q-001",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "耳机连蓝牙是几点几的？",
     "history": [],
     "gold_docs": [
@@ -1510,6 +1694,8 @@
   {
     "id": "Q-002",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "耳机降噪能降多少分贝？",
     "history": [],
     "gold_docs": [
@@ -1525,6 +1711,8 @@
   {
     "id": "Q-003",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "耳机喇叭单元多大？",
     "history": [],
     "gold_docs": [
@@ -1539,6 +1727,8 @@
   {
     "id": "Q-004",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "耳机充电用哪个口？",
     "history": [],
     "gold_docs": [
@@ -1554,6 +1744,8 @@
   {
     "id": "Q-005",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "耳机是啥牌子的？",
     "history": [],
     "gold_docs": [
@@ -1568,6 +1760,8 @@
   {
     "id": "Q-006",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "充电宝插口是啥样的？",
     "history": [],
     "gold_docs": [
@@ -1582,6 +1776,8 @@
   {
     "id": "Q-007",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "充电宝会不会发烫？",
     "history": [],
     "gold_docs": [
@@ -1596,6 +1792,8 @@
   {
     "id": "Q-008",
     "intent": "spec",
+    "slice": "paraphrase",
+    "product": "HiTune T3",
     "question": "充电宝能用手机看电量吗？",
     "history": [],
     "gold_docs": [
@@ -1610,6 +1808,8 @@
   {
     "id": "MT-007",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那它充电要多久？",
     "history": [
       {
@@ -1633,6 +1833,8 @@
   {
     "id": "MT-008",
     "intent": "policy",
+    "slice": "multi_turn",
+    "product": "P5",
     "question": "那它保修多久？",
     "history": [
       {
@@ -1656,6 +1858,8 @@
   {
     "id": "MT-009",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那它充电盒电池多大？",
     "history": [
       {
@@ -1679,6 +1883,8 @@
   {
     "id": "MT-010",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "P5",
     "question": "那它额定能量呢？",
     "history": [
       {
@@ -1702,6 +1908,8 @@
   {
     "id": "MT-011",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "P5",
     "question": "那充电宝能带上飞机吗？",
     "history": [
       {
@@ -1725,6 +1933,8 @@
   {
     "id": "MT-012",
     "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
     "question": "那它多重？",
     "history": [
       {
@@ -1757,7 +1967,9 @@
   {
     "id": "OOS-006",
     "intent": "spec",
-    "question": "耳机能当充电宝给手机充电吗？",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 能当充电宝给手机充电吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -1771,7 +1983,9 @@
   {
     "id": "OOS-007",
     "intent": "spec",
-    "question": "充电宝能放音乐吗？",
+    "slice": "out_of_scope",
+    "product": "P5",
+    "question": "P5 充电宝能放音乐吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -1785,7 +1999,9 @@
   {
     "id": "OOS-008",
     "intent": "spec",
-    "question": "耳机支持有线连接吗？",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 支持有线连接吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -1799,7 +2015,9 @@
   {
     "id": "OOS-009",
     "intent": "spec",
-    "question": "充电宝有蓝牙功能吗？",
+    "slice": "out_of_scope",
+    "product": "P5",
+    "question": "P5 充电宝有蓝牙功能吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -1813,7 +2031,9 @@
   {
     "id": "OOS-010",
     "intent": "spec",
-    "question": "耳机能防水吗？",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 能防水吗？",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
@@ -1827,12 +2047,16 @@
   {
     "id": "RC-003",
     "intent": "recommend",
+    "slice": "recommend",
+    "product": "全部商品",
     "question": "推荐几款耳机",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
-      "1 款",
-      "HiTune"
+      "3 款",
+      "HiTune T3",
+      "HiTune T5",
+      "HiTune X6"
     ],
     "forbidden_keywords": [],
     "expect_citation": true
@@ -1840,12 +2064,2517 @@
   {
     "id": "RC-004",
     "intent": "recommend",
-    "question": "现在有几款耳机",
+    "slice": "recommend",
+    "product": "全部商品",
+    "question": "现在有几款充电宝",
     "history": [],
     "gold_docs": [],
     "required_keywords": [
-      "1 款",
-      "HiTune"
+      "2 款",
+      "P5",
+      "P3"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-001",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 的蓝牙版本是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:蓝牙版本",
+      "faq:T5 蓝牙版本"
+    ],
+    "required_keywords": [
+      "5.4"
+    ],
+    "forbidden_keywords": [
+      "5.3"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-002",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 的降噪深度是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:降噪",
+      "faq:T5 降噪深度"
+    ],
+    "required_keywords": [
+      "42dB"
+    ],
+    "forbidden_keywords": [
+      "30dB"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-003",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 续航多久？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:续航时间"
+    ],
+    "required_keywords": [
+      "8 小时",
+      "32 小时"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-004",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 单只耳机有多重？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:单只重量"
+    ],
+    "required_keywords": [
+      "4.8g"
+    ],
+    "forbidden_keywords": [
+      "4.3g"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-005",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 整机重量是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:整机重量（含充电盒）"
+    ],
+    "required_keywords": [
+      "47g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-006",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 能同时连接两台设备吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:蓝牙多点连接",
+      "faq:T5 多点连接"
+    ],
+    "required_keywords": [
+      "两台设备"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-007",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 的 App 能做什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:App 调节",
+      "faq:T5 App 功能"
+    ],
+    "required_keywords": [
+      "绿联智联",
+      "EQ"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-008",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 支持哪些音频编码？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:音频解析"
+    ],
+    "required_keywords": [
+      "LDAC",
+      "AAC"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-009",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 耳机充电要多久？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:耳机充电时长"
+    ],
+    "required_keywords": [
+      "1.5 小时"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-010",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 的型号是什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:型号"
+    ],
+    "required_keywords": [
+      "WS209"
+    ],
+    "forbidden_keywords": [
+      "WS106"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-011",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 包装里有哪些东西？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:包装清单"
+    ],
+    "required_keywords": [
+      "耳塞",
+      "充电线"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "T5-012",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune T5",
+    "question": "HiTune T5 耳机电池容量多大？",
+    "history": [],
+    "gold_docs": [
+      "manual_t5:耳机电池容量"
+    ],
+    "required_keywords": [
+      "50mAh"
+    ],
+    "forbidden_keywords": [
+      "45mAh"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-001",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 的蓝牙版本是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:蓝牙版本"
+    ],
+    "required_keywords": [
+      "5.3"
+    ],
+    "forbidden_keywords": [
+      "5.4"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-002",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 的防水等级是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:防水等级",
+      "faq:X6 防水等级"
+    ],
+    "required_keywords": [
+      "IPX5"
+    ],
+    "forbidden_keywords": [
+      "IPX7"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-003",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 是怎么佩戴的？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:佩戴方式",
+      "faq:X6 佩戴方式"
+    ],
+    "required_keywords": [
+      "开放式",
+      "不入耳"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-004",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 续航多久？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:续航时间",
+      "faq:X6 续航时间"
+    ],
+    "required_keywords": [
+      "10 小时",
+      "40 小时"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-005",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 单只耳机有多重？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:单只重量"
+    ],
+    "required_keywords": [
+      "8.5g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-006",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 整机重量是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:整机重量（含充电盒）"
+    ],
+    "required_keywords": [
+      "68g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-007",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 的发声单元多大？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:单元"
+    ],
+    "required_keywords": [
+      "15mm"
+    ],
+    "forbidden_keywords": [
+      "10mm"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-008",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 适合运动时戴吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:运动场景"
+    ],
+    "required_keywords": [
+      "跑步",
+      "骑行",
+      "健身"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-009",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 的型号是什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:型号"
+    ],
+    "required_keywords": [
+      "WS320"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-010",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 充电盒电池容量多大？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:充电盒电池容量"
+    ],
+    "required_keywords": [
+      "600mAh"
+    ],
+    "forbidden_keywords": [
+      "400mAh"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "X6-011",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HiTune X6",
+    "question": "HiTune X6 有主动降噪吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_x6:降噪"
+    ],
+    "required_keywords": [
+      "无 ANC"
+    ],
+    "forbidden_keywords": [
+      "30dB",
+      "42dB"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-001",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 充电宝的电池容量是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:电池容量"
+    ],
+    "required_keywords": [
+      "5000mAh"
+    ],
+    "forbidden_keywords": [
+      "10000mAh"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-002",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 充电宝的额定能量是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:额定能量"
+    ],
+    "required_keywords": [
+      "19.25Wh"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-003",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 磁吸无线充电功率是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:无线输出"
+    ],
+    "required_keywords": [
+      "15W"
+    ],
+    "forbidden_keywords": [
+      "22.5W"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-004",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 充电宝净重多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:净重"
+    ],
+    "required_keywords": [
+      "137g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-005",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 充电宝尺寸多大？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:尺寸"
+    ],
+    "required_keywords": [
+      "97×65×14mm"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-006",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 充电宝能给耳机充电吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:智能管理"
+    ],
+    "required_keywords": [
+      "低电流模式"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-007",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "P3",
+    "question": "P3 充电宝保修多久？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:保修",
+      "policy:保修期限"
+    ],
+    "required_keywords": [
+      "1 年"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-008",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 充电宝能带上飞机吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:认证",
+      "faq:P3 上飞机"
+    ],
+    "required_keywords": [
+      "飞机"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-009",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 充电宝的型号是什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:型号"
+    ],
+    "required_keywords": [
+      "PB508"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-010",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 磁吸兼容哪些手机？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:磁吸使用",
+      "faq:P3 磁吸兼容"
+    ],
+    "required_keywords": [
+      "磁吸手机壳",
+      "磁吸的手机"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P3-011",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P3",
+    "question": "P3 充电宝是什么品牌？",
+    "history": [],
+    "gold_docs": [
+      "manual_p3:品牌"
+    ],
+    "required_keywords": [
+      "UGREEN"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-001",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "65W 充电器",
+    "question": "65W 充电器最大输出是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:最大输出"
+    ],
+    "required_keywords": [
+      "65W"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-002",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "65W 充电器",
+    "question": "65W 充电器有几个接口？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:接口"
+    ],
+    "required_keywords": [
+      "2 个 USB-C",
+      "1 个 USB-A"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-003",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "65W 充电器",
+    "question": "65W 充电器能充笔记本电脑吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:兼容设备"
+    ],
+    "required_keywords": [
+      "轻薄笔记本"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-004",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "65W 充电器",
+    "question": "65W 充电器有多重？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:重量"
+    ],
+    "required_keywords": [
+      "115g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-005",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "65W 充电器",
+    "question": "65W 充电器的插脚能折叠吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:插脚"
+    ],
+    "required_keywords": [
+      "折叠"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-006",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "65W 充电器",
+    "question": "65W 充电器支持哪些快充协议？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:快充协议"
+    ],
+    "required_keywords": [
+      "PD 3.0",
+      "PPS"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-007",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "65W 充电器",
+    "question": "65W 充电器保修多久？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:保修",
+      "policy:保修期限"
+    ],
+    "required_keywords": [
+      "1 年"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-008",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "65W 充电器",
+    "question": "65W 充电器的型号是什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:型号"
+    ],
+    "required_keywords": [
+      "CD265"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G65-009",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "65W 充电器",
+    "question": "65W 充电器能给 Switch 充电吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:兼容设备"
+    ],
+    "required_keywords": [
+      "Switch"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G100-001",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "100W 充电器",
+    "question": "100W 充电器最大输出是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan100:最大输出"
+    ],
+    "required_keywords": [
+      "100W"
+    ],
+    "forbidden_keywords": [
+      "65W"
+    ],
+    "expect_citation": true
+  },
+  {
+    "id": "G100-002",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "100W 充电器",
+    "question": "100W 充电器有几个接口？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan100:接口"
+    ],
+    "required_keywords": [
+      "3 个 USB-C",
+      "1 个 USB-A"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G100-003",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "100W 充电器",
+    "question": "100W 充电器有多重？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan100:重量"
+    ],
+    "required_keywords": [
+      "210g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G100-004",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "100W 充电器",
+    "question": "100W 充电器能充笔记本电脑吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan100:兼容设备"
+    ],
+    "required_keywords": [
+      "笔记本电脑"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G100-005",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "100W 充电器",
+    "question": "100W 充电器支持哪些快充协议？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan100:快充协议"
+    ],
+    "required_keywords": [
+      "PD 3.0",
+      "PPS"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G100-006",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "100W 充电器",
+    "question": "100W 充电器的插脚能折叠吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan100:插脚"
+    ],
+    "required_keywords": [
+      "折叠"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G100-007",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "100W 充电器",
+    "question": "100W 充电器的型号是什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan100:型号"
+    ],
+    "required_keywords": [
+      "CD226"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "G100-008",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "100W 充电器",
+    "question": "100W 充电器能给 Switch 充电吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan100:兼容设备"
+    ],
+    "required_keywords": [
+      "Switch"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-001",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "10 合 1 扩展坞的视频输出最高支持多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:视频输出"
+    ],
+    "required_keywords": [
+      "4K 60Hz"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-002",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞有几个 USB 接口？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:USB 接口"
+    ],
+    "required_keywords": [
+      "2 个 USB-A",
+      "1 个 USB-C"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-003",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞有网口吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:网口"
+    ],
+    "required_keywords": [
+      "千兆"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-004",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞能读 SD 卡吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:读卡器"
+    ],
+    "required_keywords": [
+      "SD"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-005",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞支持多大功率的 PD 供电？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:供电"
+    ],
+    "required_keywords": [
+      "100W",
+      "15W"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-006",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞兼容 Mac 吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:兼容系统"
+    ],
+    "required_keywords": [
+      "macOS"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-007",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞的线有多长？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:线长"
+    ],
+    "required_keywords": [
+      "18cm"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-008",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞的型号是什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:型号"
+    ],
+    "required_keywords": [
+      "CM498"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-009",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞能接 4K 显示器吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:视频输出"
+    ],
+    "required_keywords": [
+      "4K 60Hz",
+      "HDMI 2.0"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-010",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞输出视频需要主机支持什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:使用提示"
+    ],
+    "required_keywords": [
+      "DisplayPort Alt Mode"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "DOCK-011",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞有多重？",
+    "history": [],
+    "gold_docs": [
+      "manual_dock:重量"
+    ],
+    "required_keywords": [
+      "125g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-001",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线有多长？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:线长"
+    ],
+    "required_keywords": [
+      "2 米"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-002",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线的带宽是多少？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:带宽"
+    ],
+    "required_keywords": [
+      "48Gbps"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-003",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线支持 8K 吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:分辨率支持"
+    ],
+    "required_keywords": [
+      "8K 60Hz"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-004",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线支持 4K 120Hz 吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:分辨率支持"
+    ],
+    "required_keywords": [
+      "4K 120Hz"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-005",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线支持 HDR 吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:HDR 支持"
+    ],
+    "required_keywords": [
+      "HDR10",
+      "Dolby Vision"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-006",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线支持 eARC 吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:音频回传"
+    ],
+    "required_keywords": [
+      "eARC"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-007",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线的型号是什么？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:型号"
+    ],
+    "required_keywords": [
+      "HD159"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-008",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线能接 PS5 吗？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:兼容设备"
+    ],
+    "required_keywords": [
+      "PS5"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "HDMI-009",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线有多重？",
+    "history": [],
+    "gold_docs": [
+      "manual_hdmi:重量"
+    ],
+    "required_keywords": [
+      "88g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P5X-001",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
+    "question": "P5 充电宝 30 分钟能给 iPhone 17 充多少电？",
+    "history": [],
+    "gold_docs": [
+      "powerbank:快充速度"
+    ],
+    "required_keywords": [
+      "58%"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P5X-002",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
+    "question": "P5 充电宝支持双向快充吗？",
+    "history": [],
+    "gold_docs": [
+      "powerbank:接口"
+    ],
+    "required_keywords": [
+      "双向"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P5X-003",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
+    "question": "P5 充电宝能带上高铁吗？",
+    "history": [],
+    "gold_docs": [
+      "powerbank:认证"
+    ],
+    "required_keywords": [
+      "高铁"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "P5X-004",
+    "intent": "spec",
+    "slice": "spec",
+    "product": "P5",
+    "question": "P5 充电宝的 BMS 智能管理有什么用？",
+    "history": [],
+    "gold_docs": [
+      "powerbank:智能管理"
+    ],
+    "required_keywords": [
+      "BMS",
+      "APP"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-001",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "购买耳机后不喜欢，可以七天无理由退吗？",
+    "history": [],
+    "gold_docs": [
+      "policy:7 天无理由退货"
+    ],
+    "required_keywords": [
+      "7 天",
+      "二次销售"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-002",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "质量问题退货运费谁出？",
+    "history": [],
+    "gold_docs": [
+      "policy:退货运费"
+    ],
+    "required_keywords": [
+      "商家承担"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-003",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "下单后多久发货？",
+    "history": [],
+    "gold_docs": [
+      "policy:发货时效"
+    ],
+    "required_keywords": [
+      "48 小时"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-004",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "怎么查询物流？",
+    "history": [],
+    "gold_docs": [
+      "policy:物流查询"
+    ],
+    "required_keywords": [
+      "订单详情页",
+      "运单号"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-005",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "买完手机降价了可以保价吗？",
+    "history": [],
+    "gold_docs": [
+      "policy:价保规则"
+    ],
+    "required_keywords": [
+      "30 天"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-006",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "可以开增值税专用发票吗？",
+    "history": [],
+    "gold_docs": [
+      "policy:发票类型"
+    ],
+    "required_keywords": [
+      "增值税专用发票"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-007",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "电子发票多久能收到？",
+    "history": [],
+    "gold_docs": [
+      "policy:发票开具"
+    ],
+    "required_keywords": [
+      "1 个工作日"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-008",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "退款多久到账？",
+    "history": [],
+    "gold_docs": [
+      "policy:退款到账"
+    ],
+    "required_keywords": [
+      "1-3 个工作日"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-009",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "换货流程是什么？",
+    "history": [],
+    "gold_docs": [
+      "policy:换货流程"
+    ],
+    "required_keywords": [
+      "质检",
+      "48 小时"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-010",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "人为损坏能免费维修吗？",
+    "history": [],
+    "gold_docs": [
+      "policy:维修方式"
+    ],
+    "required_keywords": [
+      "付费维修"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-011",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "收到货发现包装破损怎么办？",
+    "history": [],
+    "gold_docs": [
+      "policy:包装破损"
+    ],
+    "required_keywords": [
+      "拒收",
+      "补发"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-012",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "客服几点下班？",
+    "history": [],
+    "gold_docs": [
+      "policy:客服时间"
+    ],
+    "required_keywords": [
+      "9:00-22:00"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-013",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "充电宝可以托运吗？",
+    "history": [],
+    "gold_docs": [
+      "policy:充电宝携带规定"
+    ],
+    "required_keywords": [
+      "禁止托运"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-014",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "签收后第十天发现坏了，还能换吗？",
+    "history": [],
+    "gold_docs": [
+      "policy:15 天换货"
+    ],
+    "required_keywords": [
+      "15 天"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-015",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "保修需要提供哪些凭证？",
+    "history": [],
+    "gold_docs": [
+      "policy:保修凭证"
+    ],
+    "required_keywords": [
+      "保修卡",
+      "票据",
+      "SN"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-016",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "65W 充电器",
+    "question": "65W 充电器保修多久？",
+    "history": [],
+    "gold_docs": [
+      "manual_gan65:保修",
+      "policy:保修期限"
+    ],
+    "required_keywords": [
+      "1 年"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "POL-017",
+    "intent": "policy",
+    "slice": "policy",
+    "product": "通用",
+    "question": "确认收货后怎么开发票？",
+    "history": [],
+    "gold_docs": [
+      "policy:发票开具"
+    ],
+    "required_keywords": [
+      "申请开票"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-001",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T5",
+    "question": "那它降噪深度是多少？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HiTune T5 的蓝牙版本是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "HiTune T5 蓝牙版本为 5.4。"
+      }
+    ],
+    "gold_docs": [
+      "manual_t5:降噪"
+    ],
+    "required_keywords": [
+      "42dB"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-002",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T5",
+    "question": "那它支持哪些音频编码？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HiTune T5 续航多久？"
+      },
+      {
+        "role": "assistant",
+        "content": "HiTune T5 单次约 8 小时，搭配充电盒约 32 小时。"
+      }
+    ],
+    "gold_docs": [
+      "manual_t5:音频解析"
+    ],
+    "required_keywords": [
+      "LDAC"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-003",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T5",
+    "question": "那它能同时连接两台设备吗？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HiTune T5 的蓝牙版本是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "HiTune T5 蓝牙版本为 5.4。"
+      }
+    ],
+    "gold_docs": [
+      "manual_t5:蓝牙多点连接"
+    ],
+    "required_keywords": [
+      "两台设备"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-004",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune X6",
+    "question": "那它能戴着游泳吗？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HiTune X6 的防水等级是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "HiTune X6 支持 IPX5 生活防水。"
+      }
+    ],
+    "gold_docs": [
+      "manual_x6:防水等级",
+      "faq:X6 防水等级"
+    ],
+    "required_keywords": [
+      "不可游泳"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-005",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune X6",
+    "question": "那它续航多久？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HiTune X6 适合运动时戴吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "HiTune X6 适合跑步、骑行和健身。"
+      }
+    ],
+    "gold_docs": [
+      "manual_x6:续航时间"
+    ],
+    "required_keywords": [
+      "10 小时",
+      "40 小时"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-006",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "P3",
+    "question": "那它有多重？",
+    "history": [
+      {
+        "role": "user",
+        "content": "P3 充电宝的电池容量是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "P3 充电宝电池容量为 5000mAh。"
+      }
+    ],
+    "gold_docs": [
+      "manual_p3:净重"
+    ],
+    "required_keywords": [
+      "137g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-007",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "P3",
+    "question": "那它能带上飞机吗？",
+    "history": [
+      {
+        "role": "user",
+        "content": "P3 充电宝的额定能量是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "P3 额定能量 19.25Wh。"
+      }
+    ],
+    "gold_docs": [
+      "manual_p3:认证"
+    ],
+    "required_keywords": [
+      "飞机"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-008",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "65W 充电器",
+    "question": "那它有几个接口？",
+    "history": [
+      {
+        "role": "user",
+        "content": "65W 充电器最大输出是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "65W 充电器单口最大输出 65W。"
+      }
+    ],
+    "gold_docs": [
+      "manual_gan65:接口"
+    ],
+    "required_keywords": [
+      "2 个 USB-C",
+      "1 个 USB-A"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-009",
+    "intent": "policy",
+    "slice": "multi_turn",
+    "product": "100W 充电器",
+    "question": "那它保修多久？",
+    "history": [
+      {
+        "role": "user",
+        "content": "100W 充电器最大输出是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "100W 充电器最大输出 100W。"
+      }
+    ],
+    "gold_docs": [
+      "manual_gan100:保修",
+      "policy:保修期限"
+    ],
+    "required_keywords": [
+      "1 年"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-010",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "10 合 1 扩展坞",
+    "question": "那它能边用边充吗？",
+    "history": [
+      {
+        "role": "user",
+        "content": "扩展坞支持多大功率的 PD 供电？"
+      },
+      {
+        "role": "assistant",
+        "content": "扩展坞支持 USB-C PD 100W 输入。"
+      }
+    ],
+    "gold_docs": [
+      "manual_dock:供电"
+    ],
+    "required_keywords": [
+      "PD 100W",
+      "15W"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-011",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "10 合 1 扩展坞",
+    "question": "那它兼容 Mac 吗？",
+    "history": [
+      {
+        "role": "user",
+        "content": "扩展坞能接 4K 显示器吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "扩展坞支持 HDMI 2.0 4K 60Hz。"
+      }
+    ],
+    "gold_docs": [
+      "manual_dock:兼容系统"
+    ],
+    "required_keywords": [
+      "macOS"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-012",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HDMI 2.1 视频线",
+    "question": "那它支持 8K 吗？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HDMI 线有多长？"
+      },
+      {
+        "role": "assistant",
+        "content": "HDMI 线长 2 米。"
+      }
+    ],
+    "gold_docs": [
+      "manual_hdmi:分辨率支持"
+    ],
+    "required_keywords": [
+      "8K 60Hz"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-013",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T5",
+    "question": "那 T5 呢，降噪深度是多少？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HiTune T3 降噪深度是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "HiTune T3 降噪深度为 30dB。"
+      }
+    ],
+    "gold_docs": [
+      "manual_t5:降噪"
+    ],
+    "required_keywords": [
+      "42dB"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-014",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "P3",
+    "question": "那 P3 有多重？",
+    "history": [
+      {
+        "role": "user",
+        "content": "P5 充电宝净重多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "P5 净重 203.4g。"
+      }
+    ],
+    "gold_docs": [
+      "manual_p3:净重"
+    ],
+    "required_keywords": [
+      "137g"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-015",
+    "intent": "spec",
+    "slice": "multi_turn",
+    "product": "HiTune T3",
+    "question": "那它是什么品牌？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HiTune T3 续航多久？"
+      },
+      {
+        "role": "assistant",
+        "content": "HiTune T3 单次约 7 小时。"
+      }
+    ],
+    "gold_docs": [
+      "manual:品牌"
+    ],
+    "required_keywords": [
+      "UGREEN"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "MT2-016",
+    "intent": "price",
+    "slice": "multi_turn",
+    "product": "HiTune T5",
+    "question": "那它多少钱？",
+    "history": [
+      {
+        "role": "user",
+        "content": "HiTune T5 的降噪深度是多少？"
+      },
+      {
+        "role": "assistant",
+        "content": "HiTune T5 降噪深度 42dB。"
+      }
+    ],
+    "gold_docs": [],
+    "required_keywords": [
+      "299 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "OOS2-001",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "HiTune T5",
+    "question": "HiTune T5 能游泳时戴吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-002",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 支持无线充电吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-003",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "P5",
+    "question": "P5 充电宝支持无线充电吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-004",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "P3",
+    "question": "P3 充电宝能防水吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-005",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "65W 充电器",
+    "question": "65W 充电器支持无线充电吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-006",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "100W 充电器",
+    "question": "100W 充电器能当充电宝用吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-007",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞支持雷电 4 吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-008",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线支持无线投屏吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-009",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "HiTune T3",
+    "question": "HiTune T3 支持记忆棉耳塞吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "OOS2-010",
+    "intent": "spec",
+    "slice": "out_of_scope",
+    "product": "HiTune X6",
+    "question": "HiTune X6 支持 LDAC 吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "CHAT-001",
+    "intent": "unknown",
+    "slice": "unknown",
+    "product": "通用",
+    "question": "今天北京天气怎么样？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "CHAT-002",
+    "intent": "unknown",
+    "slice": "unknown",
+    "product": "通用",
+    "question": "帮我写一首关于春天的诗。",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "CHAT-003",
+    "intent": "unknown",
+    "slice": "unknown",
+    "product": "通用",
+    "question": "你是谁？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "CHAT-004",
+    "intent": "unknown",
+    "slice": "unknown",
+    "product": "通用",
+    "question": "明天会下雨吗？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "CHAT-005",
+    "intent": "unknown",
+    "slice": "unknown",
+    "product": "通用",
+    "question": "讲个笑话吧。",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "CHAT-006",
+    "intent": "unknown",
+    "slice": "unknown",
+    "product": "通用",
+    "question": "帮我翻译一句英文。",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "无法回答"
+    ],
+    "forbidden_keywords": [
+      "来源"
+    ],
+    "expect_citation": false
+  },
+  {
+    "id": "TOOL-006",
+    "intent": "price",
+    "slice": "price",
+    "product": "100W 充电器",
+    "question": "100W 充电器多少钱？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "249 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "TOOL-007",
+    "intent": "price",
+    "slice": "price",
+    "product": "P3",
+    "question": "P3 充电宝多少钱？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "169 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "TOOL-008",
+    "intent": "price",
+    "slice": "price",
+    "product": "10 合 1 扩展坞",
+    "question": "扩展坞多少钱？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "399 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "TOOL-009",
+    "intent": "price",
+    "slice": "price",
+    "product": "HDMI 2.1 视频线",
+    "question": "HDMI 线多少钱？",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "79 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "C-004",
+    "intent": "complaint",
+    "slice": "complaint",
+    "product": "HiTune T5",
+    "question": "HiTune T5 刚买就坏了，我要退货。",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "人工"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": false
+  },
+  {
+    "id": "C-005",
+    "intent": "complaint",
+    "slice": "complaint",
+    "product": "P3",
+    "question": "P3 充电宝充不进电，我要投诉。",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "人工"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": false
+  },
+  {
+    "id": "C-006",
+    "intent": "complaint",
+    "slice": "complaint",
+    "product": "通用",
+    "question": "你们客服态度太差了。",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "人工"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": false
+  },
+  {
+    "id": "C-007",
+    "intent": "complaint",
+    "slice": "complaint",
+    "product": "通用",
+    "question": "东西不想要了，给我退了吧。",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "人工"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": false
+  },
+  {
+    "id": "REC-005",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "HiTune T5",
+    "question": "推荐一款 300 元以内的耳机",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "HiTune T5",
+      "299 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-006",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "HiTune X6",
+    "question": "推荐一款适合跑步的耳机",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "HiTune X6",
+      "259 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-007",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "HiTune T5",
+    "question": "推荐一款支持 LDAC 的耳机",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "HiTune T5",
+      "LDAC"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-008",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "P3",
+    "question": "推荐一款 200 元以内的充电宝",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "P3",
+      "169 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-009",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "P3",
+    "question": "推荐一款磁吸充电宝",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "P3",
+      "磁吸"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-010",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "P5",
+    "question": "推荐一款能带上飞机的充电宝",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "P5",
+      "129 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-011",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "100W 充电器",
+    "question": "推荐一款能充笔记本的充电器",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "100W",
+      "249 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-012",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "HiTune T3",
+    "question": "推荐一款便宜的耳机",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "HiTune T3",
+      "199 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-013",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "65W 充电器",
+    "question": "推荐一款 150 元以内的充电器",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "65W",
+      "139 元"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-014",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "10 合 1 扩展坞",
+    "question": "推荐一款 4K 扩展坞",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "扩展坞",
+      "4K 60Hz"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-015",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "HDMI 2.1 视频线",
+    "question": "推荐一款 8K 视频线",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "HDMI",
+      "8K"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-016",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "65W 充电器",
+    "question": "现在有几款充电器",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "2 款",
+      "65W",
+      "100W"
+    ],
+    "forbidden_keywords": [],
+    "expect_citation": true
+  },
+  {
+    "id": "REC-017",
+    "intent": "recommend",
+    "slice": "recommend",
+    "product": "HiTune X6",
+    "question": "预算 300 元，推荐一款适合运动的耳机",
+    "history": [],
+    "gold_docs": [],
+    "required_keywords": [
+      "HiTune X6",
+      "259 元"
     ],
     "forbidden_keywords": [],
     "expect_citation": true

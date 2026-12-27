@@ -60,7 +60,13 @@ def parse_manual(path: Path, source="manual"):
 def parse_faq(path: Path):
     chunks = []
     for item in json.loads(path.read_text(encoding="utf-8")):
-        chunks.append({"source": "faq", "category": "faq", "title": item["title"], "content": item["a"]})
+        content = item["a"]
+        product = (item.get("product") or "").strip()
+        # FAQ 跨商品共用同一 source；用商品名前缀区分，避免「T3 的 App」误命中 T5 的 FAQ。
+        if product and product not in content:
+            content = f"{product}｜{content}"
+        chunks.append({"source": "faq", "category": "faq",
+                       "title": item["title"], "content": content})
     return chunks
 
 
@@ -79,6 +85,53 @@ def load_synonyms(path):
 
 
 SYNONYMS = load_synonyms(BASE / "data" / "synonyms.json")
+
+# 兼容历史 doc_id：manual.txt / manual_powerbank.txt 是最早的两份语料，
+# 其余 manual_*.txt 用文件名做 source（如 manual_t5:蓝牙版本）。
+LEGACY_MANUAL_SOURCES = {
+    "manual.txt": "manual",
+    "manual_powerbank.txt": "powerbank",
+}
+
+
+def _manual_files():
+    """自动发现 data/ 下所有 manual*.txt（新增商品只需加文件，不改加载代码）。"""
+    return sorted((BASE / "data").glob("manual*.txt"))
+
+
+def _manual_product_name(chunks):
+    """从「品名」块解析商品名，用于给每个切片补商品上下文。
+
+    多商品语料里「蓝牙版本：5.3」本身不含商品名，切片不做商品标注会让
+    「HiTune T5 蓝牙版本」无法区分同标题的 T3/T5 文档。
+    """
+    for c in chunks:
+        if c["title"] == "品名":
+            parts = re.split(r"[：:]", c["content"], 1)
+            if len(parts) == 2 and parts[1].strip():
+                return parts[1].strip()
+    return ""
+
+
+def _annotate_manual_product(chunks):
+    name = _manual_product_name(chunks)
+    if not name:
+        return chunks
+    for c in chunks:
+        if c["title"] != "品名" and name not in c["content"]:
+            c["content"] = f"{name}｜{c['content']}"
+    return chunks
+
+
+def load_corpus_chunks():
+    """解析 data/ 全量语料（说明书自动发现 + FAQ + 政策），供 BM25/数据中台共用。"""
+    chunks = []
+    for p in _manual_files():
+        source = LEGACY_MANUAL_SOURCES.get(p.name, p.stem)
+        chunks += _annotate_manual_product(parse_manual(p, source=source))
+    chunks += parse_faq(BASE / "data" / "faq.json")
+    chunks += parse_policy(BASE / "data" / "policy.json")
+    return chunks
 
 
 class BM25Retriever:
@@ -121,12 +174,7 @@ class BM25Retriever:
         self.conn.commit()
 
     def _load_chunks(self):
-        chunks = []
-        chunks += parse_manual(BASE / "data" / "manual.txt")
-        chunks += parse_faq(BASE / "data" / "faq.json")
-        chunks += parse_policy(BASE / "data" / "policy.json")
-        chunks += parse_manual(BASE / "data" / "manual_powerbank.txt", source="powerbank")
-        return chunks
+        return load_corpus_chunks()
 
     @staticmethod
     def _hash(text):
@@ -293,14 +341,19 @@ class BM25Retriever:
         self.n = len(self.docs)
         self.avgdl = total_len / self.n if self.n else 0.0
 
-    def _scored(self, query):
-        """返回 [(score, doc)]，按分数降序，只含 score>0 的文档（供混合检索复用）。"""
+    def _scored(self, query, allowed_sources=None):
+        """返回 [(score, doc)]，按分数降序，只含 score>0 的文档（供混合检索复用）。
+
+        allowed_sources：可选的元数据过滤（如只看当前商品的说明书 + FAQ + 政策）。
+        """
         qtoks = set(_bigrams(query))
         if not qtoks:
             return []
         n, avgdl = self.n, self.avgdl
         scored = []
         for d in self.docs:
+            if allowed_sources is not None and d["source"] not in allowed_sources:
+                continue
             score = 0.0
             for t in qtoks:
                 df = self.df.get(t, 0)
@@ -321,12 +374,12 @@ class BM25Retriever:
         scored.sort(key=lambda x: -x[0])
         return scored
 
-    def search(self, query, top_k=5):
+    def search(self, query, top_k=5, allowed_sources=None):
         return [
             {
                 "doc_id": d["doc_id"], "source": d["source"],
                 "title": d["title"], "content": d["content"],
                 "score": round(s, 3),
             }
-            for s, d in self._scored(query)[:top_k]
+            for s, d in self._scored(query, allowed_sources=allowed_sources)[:top_k]
         ]

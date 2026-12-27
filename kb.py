@@ -16,16 +16,12 @@ import tempfile
 import time
 from pathlib import Path
 
-from db import BM25Retriever, parse_manual, parse_faq, parse_policy, DB_PATH
-from ingest import build_chunks_from_file, parse_txt
+from db import (LEGACY_MANUAL_SOURCES, BM25Retriever, DB_PATH,
+                _annotate_manual_product, _manual_files, load_corpus_chunks,
+                parse_faq, parse_manual, parse_policy)
+from ingest import build_chunks_from_file
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
-DATA_FILES = {
-    "manual.txt": "manual",
-    "manual_powerbank.txt": "powerbank",
-    "faq.json": "faq",
-    "policy.json": "policy",
-}
 
 
 class KnowledgeBase:
@@ -46,22 +42,32 @@ class KnowledgeBase:
     # ---- 数据文件切片参数（来自 config，可覆盖）----
     @staticmethod
     def _data_chunks(chunk_size=0, overlap=0):
-        """用给定切片参数重新解析 data/ 目录（chunk_size=0 沿用键值行细粒度默认）。"""
+        """用给定切片参数重新解析 data/ 目录（chunk_size=0 沿用键值行细粒度默认）。
+
+        说明书自动发现、商品上下文标注、FAQ 商品前缀都复用 db.load_corpus_chunks，
+        避免数据中台重切后丢掉新商品/新 FAQ（之前这里是硬编码旧 4 个文件）。
+        """
+        if not chunk_size:
+            return load_corpus_chunks()
         chunks = []
-        for fname, source in DATA_FILES.items():
-            p = DATA_DIR / fname
-            if fname.endswith(".json"):
-                if source == "faq":
-                    chunks += parse_faq(p)
-                else:
-                    chunks += parse_policy(p)
-            else:
-                if chunk_size and chunk_size > 0:
-                    for c in parse_txt(p, chunk_size, overlap):
-                        chunks.append({"source": source, "category": "spec",
-                                       "title": c["title"], "content": c["content"]})
-                else:
-                    chunks += parse_manual(p, source=source)
+        step = max(1, chunk_size - overlap)
+        for p in _manual_files():
+            source = LEGACY_MANUAL_SOURCES.get(p.name, p.stem)
+            flat = []
+            for c in parse_manual(p, source=source):
+                text = c["content"]
+                if len(text) <= chunk_size:
+                    flat.append(c)
+                    continue
+                # 超长键值行再硬切；用 #n 保证 doc_id 唯一。
+                for i in range(0, len(text), step):
+                    piece = text[i:i + chunk_size]
+                    if piece.strip():
+                        flat.append(dict(c, title=f"{c['title']}#{i // step + 1}",
+                                         content=piece))
+            chunks += _annotate_manual_product(flat)
+        chunks += parse_faq(DATA_DIR / "faq.json")
+        chunks += parse_policy(DATA_DIR / "policy.json")
         return chunks
 
     # ---- 入库 ----

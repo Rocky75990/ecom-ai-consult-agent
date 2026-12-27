@@ -28,6 +28,18 @@ def test_chat_returns_meta():
     assert meta["latency_ms"] >= 0
 
 
+def test_chat_cached_response_keeps_meta():
+    """命中原答案缓存时也要返回 intent/product，且评测用的证据不丢。"""
+    c = _client()
+    q = "HiTune T5 的降噪深度是多少？"
+    first = c.post("/chat", json={"question": q}).json()
+    second = c.post("/chat", json={"question": q}).json()
+    assert "42dB" in first["answer"] and "42dB" in second["answer"]
+    assert first["meta"]["intent"] == "spec"
+    assert second["meta"]["intent"] == "spec"
+    assert "HiTune T5" in (second["meta"].get("product") or "")
+
+
 def test_kb_search():
     c = _client()
     r = c.get("/kb/search", params={"q": "续航", "top_k": 5})

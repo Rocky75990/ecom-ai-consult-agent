@@ -1,8 +1,22 @@
 [
-  {"title": "ANC 主动降噪", "a": "通过拾音器采集环境噪音，结合算法产生与噪音相反波形的频谱，用扬声器回放以抵消噪音。", "category": "faq"},
-  {"title": "续航时间", "a": "单次播放音乐约 7 小时，搭配充电盒约 24 小时。", "category": "faq"},
-  {"title": "蓝牙版本", "a": "蓝牙版本 5.3。", "category": "faq"},
-  {"title": "降噪深度", "a": "ANC 主动降噪，降噪深度 30dB。", "category": "faq"},
-  {"title": "单只重量", "a": "单只耳机约 4.3g。", "category": "faq"},
-  {"title": "充电口", "a": "USB-C 充电口。", "category": "faq"}
+  {"title": "ANC 主动降噪", "a": "通过拾音器采集环境噪音，结合算法产生与噪音相反波形的频谱，用扬声器回放以抵消噪音。", "category": "faq", "product": "HiTune T3"},
+  {"title": "续航时间", "a": "HiTune T3 单次播放音乐约 7 小时，搭配充电盒约 24 小时。", "category": "faq", "product": "HiTune T3"},
+  {"title": "蓝牙版本", "a": "HiTune T3 蓝牙版本 5.3。", "category": "faq", "product": "HiTune T3"},
+  {"title": "降噪深度", "a": "HiTune T3 的 ANC 主动降噪深度为 30dB。", "category": "faq", "product": "HiTune T3"},
+  {"title": "单只重量", "a": "HiTune T3 单只耳机约 4.3g。", "category": "faq", "product": "HiTune T3"},
+  {"title": "充电口", "a": "HiTune T3 充电盒使用 USB-C 充电口。", "category": "faq", "product": "HiTune T3"},
+  {"title": "T5 降噪深度", "a": "HiTune T5 的 ANC 主动降噪深度为 42dB。", "category": "faq", "product": "HiTune T5"},
+  {"title": "T5 蓝牙版本", "a": "HiTune T5 蓝牙版本为 5.4。", "category": "faq", "product": "HiTune T5"},
+  {"title": "T5 多点连接", "a": "HiTune T5 支持蓝牙多点连接，可同时连接两台设备。", "category": "faq", "product": "HiTune T5"},
+  {"title": "T5 App 功能", "a": "HiTune T5 支持绿联智联 APP，可切换降噪模式、调节 EQ 和升级固件。", "category": "faq", "product": "HiTune T5"},
+  {"title": "X6 防水等级", "a": "HiTune X6 支持 IPX5 生活防水，可防汗水和轻微喷水，不可游泳或泡水。", "category": "faq", "product": "HiTune X6"},
+  {"title": "X6 佩戴方式", "a": "HiTune X6 采用开放式挂耳不入耳佩戴，不进入耳道，适合运动时使用。", "category": "faq", "product": "HiTune X6"},
+  {"title": "X6 续航时间", "a": "HiTune X6 单次播放音乐约 10 小时，搭配充电盒约 40 小时。", "category": "faq", "product": "HiTune X6"},
+  {"title": "P3 磁吸兼容", "a": "P3 支持 15W 磁吸无线充电，支持磁吸的手机可直接吸附，其他手机需搭配磁吸手机壳。", "category": "faq", "product": "P3"},
+  {"title": "P3 上飞机", "a": "P3 额定能量 19.25Wh，通过 3C 认证，可随身带上飞机。", "category": "faq", "product": "P3"},
+  {"title": "65W 充电器兼容性", "a": "65W 氮化镓充电器支持 PD、QC、PPS 等协议，可给手机、平板、Switch 和部分轻薄本供电。", "category": "faq", "product": "65W 充电器"},
+  {"title": "100W 充电器接口", "a": "100W 氮化镓充电器有 3 个 USB-C 和 1 个 USB-A 接口。", "category": "faq", "product": "100W 充电器"},
+  {"title": "扩展坞视频输出", "a": "10 合 1 扩展坞通过 HDMI 2.0 输出视频，最高支持 4K 60Hz。", "category": "faq", "product": "扩展坞"},
+  {"title": "扩展坞供电", "a": "扩展坞支持 USB-C PD 100W 输入，扩展坞自身占用约 15W，其余功率可用于主机充电。", "category": "faq", "product": "扩展坞"},
+  {"title": "HDMI 线 8K 条件", "a": "HDMI 视频线支持 8K 60Hz，但需要两端设备、线材和内容源均支持 HDMI 2.1。", "category": "faq", "product": "HDMI 线"}
 ]

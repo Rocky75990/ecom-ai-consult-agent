@@ -104,14 +104,20 @@ class HybridRetriever:
                 out[d["doc_id"]] = c
         return out
 
-    def search(self, query, top_k=5):
-        bm_scored = self.bm25._scored(query)          # [(score, doc)] 已按分降序
+    def search(self, query, top_k=5, allowed_sources=None):
+        if allowed_sources is None:
+            bm_scored = self.bm25._scored(query)      # [(score, doc)] 已按分降序
+        else:
+            bm_scored = self.bm25._scored(query, allowed_sources=allowed_sources)
         bm_score = {d["doc_id"]: s for s, d in bm_scored}
         bm_rank = {d["doc_id"]: i for i, (_, d) in enumerate(bm_scored, start=1)}
 
         dense_score, dense_rank = {}, {}
         if self.dense_enabled and self._doc_vecs:
             dense_score = self._dense_scores(query)
+            if allowed_sources is not None:
+                dense_score = {did: s for did, s in dense_score.items()
+                               if self._by_id[did]["source"] in allowed_sources}
             for i, did in enumerate(sorted(dense_score, key=lambda k: -dense_score[k]), start=1):
                 dense_rank[did] = i
 
@@ -154,18 +160,27 @@ class HybridRetriever:
             })
         return out
 
-    def search_union(self, query, m=15):
+    def search_union(self, query, m=15, allowed_sources=None):
         """召回并集：BM25 top-m ∪ 向量 top-m（保序去重），交给下游 rerank 精排。
 
         相比 search() 的「两路融合后取 top-k」，并集保证「某一路强命中、另一路弱」的
         文档（如精确术语「尺寸」「型号」）不会被稀释出候选，让 rerank 有机会救回。
         """
-        bm_top = [d["doc_id"] for _, d in self.bm25._scored(query)[:m]]
+        if allowed_sources is None:
+            bm_top = [d["doc_id"] for _, d in self.bm25._scored(query)[:m]]
+        else:
+            bm_top = [d["doc_id"] for _, d in
+                      self.bm25._scored(query, allowed_sources=allowed_sources)[:m]]
         dense_top = []
         if self.dense_enabled and self._doc_vecs:
+            # 过滤开启时先取全量候选再过滤，避免 top-m 全被其他商品占满。
+            top_m = None if allowed_sources is not None else m
+            dense_scores = self._dense_scores(query, top_m=top_m)
+            if allowed_sources is not None:
+                dense_scores = {did: s for did, s in dense_scores.items()
+                                if self._by_id[did]["source"] in allowed_sources}
             dense_top = [did for did, _ in sorted(
-                self._dense_scores(query, top_m=m).items(),
-                key=lambda kv: -kv[1],
+                dense_scores.items(), key=lambda kv: -kv[1]
             )[:m]]
         union = list(dict.fromkeys(bm_top + dense_top))
         return [self._by_id[did] for did in union]

@@ -108,6 +108,11 @@ FastAPI 交互式文档：启动后访问 `/docs`。
 迭代故事：首轮 LLM 判官 91.1%（10 badcase，判官看不到检索证据导致引用误判）→ 证据透传后 97.3%（剩推荐类引用来源问题）→
 统一「商品目录」证据后 100%，`--compare` 显示修复 3、退化 0。详见 [docs/evaluation.md](docs/evaluation.md)。
 
+> **口径说明（v5.4 起）**：评测集已从 112 条扩至 **257 条**（新增 8 篇商品手册，配套 `catalog.py` 商品目录统一与 `evidence.py` 证据充分性门禁）。
+> 上表为 v5.3 的 112 条正式评测（真实 DeepSeek 判官 + 本地 bge-m3）。
+> v5.4 离线基线（mock 生成端 + 关键词判官，无 key 可复现）最新存档：`docs/evals/eval-run-20261227-214741.json`（257 条，recall@k=1.0、MRR=0.966、意图/回答 100%）；
+> 257 条的 LLM 判官正式结果待补跑（需 DeepSeek key）。
+
 ## 技术栈
 
 | 层 | 技术 |
@@ -170,6 +175,7 @@ FastAPI 交互式文档：启动后访问 `/docs`。
 | v5 | 服务化 FastAPI + Redis 分层缓存 + FAISS + LangGraph 多 Agent + Docker |
 | v5.1+ | 测评中台（双判官/存档/回归/看板）、数据中台（入库/版本/切片 A/B/标注）、中间件抽象（MQ/VectorStore/Langfuse）、LLM 公共 client、结构化日志、`/ready` |
 | v5.4 | React + TypeScript + Vite 前端替换 Streamlit（对话/看板/知识库/标注），SPA 同源托管 |
+| v5.5 | 评测集扩至 257 条（新增 8 篇商品手册）、商品目录统一（`catalog.py`）、证据充分性门禁（`evidence.py`）、数据集体检（`eval/dataset_stats.py`） |
 
 ## 文档
 
@@ -184,6 +190,10 @@ FastAPI 交互式文档：启动后访问 `/docs`。
 - Kafka / Milvus / Langfuse 为可选实现（接口 + 降级路径已测试），未在真实集群验证。
 - 鉴权为共享 API Key，无用户体系/配额持久化；存储未接连接池与迁移工具。
 - 评测默认 mock 生成（衡量检索基线）；有 key 时可关闭 mock 测真实生成质量。
+
+## 仓库说明
+
+> 本仓库为作品集整理后统一上传（提交历史为整理记录，非开发全程历史）；版本演进见上方「项目演进」与 `docs/`。
 
 ## License
 

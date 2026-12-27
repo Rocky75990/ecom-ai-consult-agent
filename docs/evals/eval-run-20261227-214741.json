@@ -1,0 +1,3664 @@
+{
+  "run_id": "20261227-214741",
+  "created_at": "2026-12-27 21:47:41",
+  "summary": {
+    "mode": "mock",
+    "judge": "keyword",
+    "embedding": "none",
+    "reranker": "none",
+    "cache": "layered(redis)",
+    "retrieval_mode": "bm25",
+    "n_cases": 257,
+    "recall_at_k": 1.0,
+    "mrr": 0.966,
+    "intent_acc": 1.0,
+    "answer_keyword_rate": 1.0,
+    "answer_llm_rate": null,
+    "answer_overall_rate": 1.0,
+    "badcase_count": 0,
+    "kb_total": 199,
+    "kb_versions": [
+      "(无版本)"
+    ],
+    "latency_s": 0.2
+  },
+  "retrieval": {
+    "recall_at_k": 1.0,
+    "precision_at_k": 0.2306,
+    "mrr": 0.966,
+    "n_annotated": 196,
+    "miss": []
+  },
+  "intent": {
+    "accuracy": 1.0,
+    "passed": 257,
+    "total": 257,
+    "errors": []
+  },
+  "answer": {
+    "keyword": {
+      "passed": 257,
+      "total": 257,
+      "rate": 1.0
+    },
+    "llm": {
+      "passed": 0,
+      "total": 0,
+      "rate": null,
+      "unavailable": true,
+      "error": null
+    },
+    "overall": {
+      "passed": 257,
+      "total": 257,
+      "rate": 1.0
+    }
+  },
+  "judge_consistency": {
+    "n_compared": 0,
+    "agreement": null,
+    "kw_pass_llm_fail": 0,
+    "kw_fail_llm_pass": 0
+  },
+  "badcases": [],
+  "per_case": [
+    {
+      "id": "L1-001",
+      "intent": "spec",
+      "question": "这款耳机的蓝牙版本是多少？",
+      "answer_preview": "- [来源: faq:蓝牙版本] HiTune T3 蓝牙版本 5.3。\n- [来源: manual:蓝牙版本] HiTune T3 真无线降噪蓝牙耳机｜蓝牙版本：5.3\n- [来源: manual:耳机电池容量] HiTune T3 真无",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-002",
+      "intent": "spec",
+      "question": "耳机续航多久？",
+      "answer_preview": "- [来源: faq:续航时间] HiTune T3 单次播放音乐约 7 小时，搭配充电盒约 24 小时。\n- [来源: manual:续航时间] HiTune T3 真无线降噪蓝牙耳机｜续航时间：单次播放音乐约 7 小时，搭配充电盒约 2",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-003",
+      "intent": "spec",
+      "question": "降噪深度是多少？",
+      "answer_preview": "- [来源: faq:降噪深度] HiTune T3 的 ANC 主动降噪深度为 30dB。\n- [来源: faq:T5 降噪深度] HiTune T5 的 ANC 主动降噪深度为 42dB。\n- [来源: manual_t5:降噪] 绿联",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-004",
+      "intent": "spec",
+      "question": "单只耳机有多重？",
+      "answer_preview": "- [来源: faq:单只重量] HiTune T3 单只耳机约 4.3g。\n- [来源: manual:单只重量] HiTune T3 真无线降噪蓝牙耳机｜单只重量：约 4.3g\n- [来源: manual:整机重量（含充电盒）] HiT",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-005",
+      "intent": "spec",
+      "question": "整机重量是多少？",
+      "answer_preview": "- [来源: manual_x6:整机重量（含充电盒）] 绿联 HiTune X6 开放式运动蓝牙耳机｜整机重量（含充电盒）：约 68g\n- [来源: manual_t5:整机重量（含充电盒）] 绿联 HiTune T5 真无线降噪蓝牙耳机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-006",
+      "intent": "spec",
+      "question": "充电盒的充电口是什么？",
+      "answer_preview": "- [来源: manual:充电盒充电口] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电口：USB-C\n- [来源: faq:充电口] HiTune T3 充电盒使用 USB-C 充电口。\n- [来源: manual_t5:充电盒充电",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-007",
+      "intent": "spec",
+      "question": "耳机充电要多久？",
+      "answer_preview": "- [来源: manual:耳机充电时长] HiTune T3 真无线降噪蓝牙耳机｜耳机充电时长：1.5 小时\n- [来源: manual:充电盒充电时长] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电时长：2 小时\n- [来源: m",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-008",
+      "intent": "spec",
+      "question": "充电盒充电要多久？",
+      "answer_preview": "- [来源: manual:充电盒充电时长] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电时长：2 小时\n- [来源: manual_x6:耳机充电时长] 绿联 HiTune X6 开放式运动蓝牙耳机｜耳机充电时长：1.5 小时\n- ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-009",
+      "intent": "spec",
+      "question": "耳机电池容量多大？",
+      "answer_preview": "- [来源: manual:耳机电池容量] HiTune T3 真无线降噪蓝牙耳机｜耳机电池容量：45mAh\n- [来源: manual:充电盒电池容量] HiTune T3 真无线降噪蓝牙耳机｜充电盒电池容量：400mAh\n- [来源: ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-010",
+      "intent": "spec",
+      "question": "充电盒电池容量多大？",
+      "answer_preview": "- [来源: manual:充电盒电池容量] HiTune T3 真无线降噪蓝牙耳机｜充电盒电池容量：400mAh\n- [来源: manual_t5:充电盒电池容量] 绿联 HiTune T5 真无线降噪蓝牙耳机｜充电盒电池容量：420mA",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-011",
+      "intent": "spec",
+      "question": "蓝牙有效距离多少？",
+      "answer_preview": "- [来源: manual:蓝牙距离] HiTune T3 真无线降噪蓝牙耳机｜蓝牙距离：10 米\n- [来源: manual_t5:蓝牙距离] 绿联 HiTune T5 真无线降噪蓝牙耳机｜蓝牙距离：10 米\n- [来源: manual_",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-012",
+      "intent": "spec",
+      "question": "支持哪些音频编码？",
+      "answer_preview": "- [来源: manual:音频解析] HiTune T3 真无线降噪蓝牙耳机｜音频解析：AAC、SBC\n- [来源: manual_t5:音频解析] 绿联 HiTune T5 真无线降噪蓝牙耳机｜音频解析：AAC、SBC、LDAC\n- [",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-013",
+      "intent": "spec",
+      "question": "用的什么发声单元？",
+      "answer_preview": "- [来源: manual:单元] HiTune T3 真无线降噪蓝牙耳机｜单元：10mm 复合动圈单元\n- [来源: manual_t5:单元] 绿联 HiTune T5 真无线降噪蓝牙耳机｜单元：12mm 复合动圈单元\n- [来源: m",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-014",
+      "intent": "spec",
+      "question": "这款耳机的型号是什么？",
+      "answer_preview": "- [来源: manual:型号] HiTune T3 真无线降噪蓝牙耳机｜型号：WS106\n- [来源: faq:蓝牙版本] HiTune T3 蓝牙版本 5.3。\n- [来源: manual:蓝牙版本] HiTune T3 真无线降噪蓝",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-015",
+      "intent": "spec",
+      "question": "品名是什么？",
+      "answer_preview": "- [来源: manual:品名] 品名：HiTune T3 真无线降噪蓝牙耳机\n- [来源: manual_gan65:品名] 品名：绿联 65W 氮化镓充电器\n- [来源: manual_gan100:品名] 品名：绿联 100W 氮化",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-016",
+      "intent": "spec",
+      "question": "是主动降噪耳机吗？",
+      "answer_preview": "- [来源: faq:ANC 主动降噪] HiTune T3｜通过拾音器采集环境噪音，结合算法产生与噪音相反波形的频谱，用扬声器回放以抵消噪音。\n- [来源: faq:降噪深度] HiTune T3 的 ANC 主动降噪深度为 30dB。\n",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-017",
+      "intent": "spec",
+      "question": "通话降噪是什么技术？",
+      "answer_preview": "- [来源: manual_t5:通话降噪] 绿联 HiTune T5 真无线降噪蓝牙耳机｜通话降噪：三麦克风 AI 通话降噪\n- [来源: manual:通话降噪] HiTune T3 真无线降噪蓝牙耳机｜通话降噪：AI 通话降噪，通话时",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-018",
+      "intent": "spec",
+      "question": "包装里有哪些东西？",
+      "answer_preview": "- [来源: manual:包装清单] HiTune T3 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞、USB-C 充电线、说明书、保修卡、包装盒\n- [来源: manual_x6:包装清单] 绿联 HiTune X6 开放式运动蓝牙耳机｜耳机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-019",
+      "intent": "spec",
+      "question": "有充电线和说明书吗？",
+      "answer_preview": "- [来源: manual:包装清单] HiTune T3 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞、USB-C 充电线、说明书、保修卡、包装盒\n- [来源: manual_p3:包装清单] 绿联 P3 磁吸无线充电宝 5000mAh｜充电宝",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L1-020",
+      "intent": "policy",
+      "question": "保修期多久？",
+      "answer_preview": "- [来源: manual_gan65:保修] 绿联 65W 氮化镓充电器｜保修：1 年\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线材保修期为",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-021",
+      "intent": "spec",
+      "question": "那降噪深度呢？",
+      "answer_preview": "- [来源: faq:降噪深度] HiTune T3 的 ANC 主动降噪深度为 30dB。\n- [来源: manual:降噪] HiTune T3 真无线降噪蓝牙耳机｜降噪：ANC 主动降噪，降噪深度 30dB\n- [来源: manual",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-022",
+      "intent": "spec",
+      "question": "耳机充电要多久？",
+      "answer_preview": "- [来源: manual:耳机充电时长] HiTune T3 真无线降噪蓝牙耳机｜耳机充电时长：1.5 小时\n- [来源: manual:充电盒充电时长] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电时长：2 小时\n- [来源: m",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-023",
+      "intent": "spec",
+      "question": "那充电盒充电呢？",
+      "answer_preview": "- [来源: manual:充电盒充电时长] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电时长：2 小时\n- [来源: manual:充电盒充电口] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电口：USB-C\n- [来源: ma",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-024",
+      "intent": "spec",
+      "question": "那整机重量呢？",
+      "answer_preview": "- [来源: manual:整机重量（含充电盒）] HiTune T3 真无线降噪蓝牙耳机｜整机重量（含充电盒）：约 45g\n- [来源: manual:单只重量] HiTune T3 真无线降噪蓝牙耳机｜单只重量：约 4.3g\n- [来源",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-025",
+      "intent": "spec",
+      "question": "连接距离多远？",
+      "answer_preview": "- [来源: manual_t5:蓝牙距离] 绿联 HiTune T5 真无线降噪蓝牙耳机｜蓝牙距离：10 米\n- [来源: manual:蓝牙距离] HiTune T3 真无线降噪蓝牙耳机｜蓝牙距离：10 米\n- [来源: faq:T5 ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-026",
+      "intent": "policy",
+      "question": "7 天内出问题能退吗？",
+      "answer_preview": "- [来源: policy:7 天退换] 自签收日起 7 天内（含第 7 天），产品出现非人为损坏的性能故障，可全额退款、更换同型号同规格产品或免费维修。\n- [来源: policy:7 天无理由退货] 自签收日起 7 天内，商品保持完好、",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-027",
+      "intent": "policy",
+      "question": "那第 8 到 15 天呢？",
+      "answer_preview": "- [来源: policy:15 天换货] 自签收日起第 8 天至第 15 天（含第 15 天），产品出现非人为损坏的性能故障，可更换同型号同规格产品或免费维修。\n- [来源: manual_p3:无线输出] 绿联 P3 磁吸无线充电宝 5",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-028",
+      "intent": "spec",
+      "question": "充电盒电池容量呢？",
+      "answer_preview": "- [来源: manual:充电盒电池容量] HiTune T3 真无线降噪蓝牙耳机｜充电盒电池容量：400mAh\n- [来源: manual:耳机电池容量] HiTune T3 真无线降噪蓝牙耳机｜耳机电池容量：45mAh\n- [来源: ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-029",
+      "intent": "spec",
+      "question": "发声单元多大？",
+      "answer_preview": "- [来源: manual:单元] HiTune T3 真无线降噪蓝牙耳机｜单元：10mm 复合动圈单元\n- [来源: manual_t5:单元] 绿联 HiTune T5 真无线降噪蓝牙耳机｜单元：12mm 复合动圈单元\n- [来源: m",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "L2-030",
+      "intent": "spec",
+      "question": "有保修卡吗？",
+      "answer_preview": "- [来源: policy:保修凭证] 产品保修卡、销售票据、主机机身 SN 码是产品保修服务凭证。\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-001",
+      "intent": "price",
+      "question": "HiTune T3 多少钱？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：199 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-002",
+      "intent": "price",
+      "question": "HiTune T5 现在什么价格？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：299 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-003",
+      "intent": "price",
+      "question": "P5 充电宝价格是多少？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：129 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-004",
+      "intent": "price",
+      "question": "HiTune X6 售价多少？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：259 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-005",
+      "intent": "price",
+      "question": "65W 充电器多少钱能买到？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：139 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-001",
+      "intent": "spec",
+      "question": "HiTune T3 支持哪些颜色可选？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-002",
+      "intent": "spec",
+      "question": "HiTune T3 有配套的 App 吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-003",
+      "intent": "spec",
+      "question": "HiTune T3 打游戏延迟高吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-004",
+      "intent": "spec",
+      "question": "HiTune T3 支持 aptX 无损解码吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-005",
+      "intent": "spec",
+      "question": "HiTune T3 佩戴舒适吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "C-001",
+      "intent": "complaint",
+      "question": "我要退款。",
+      "answer_preview": "已为您转接人工客服，请稍候（将保留当前对话上下文）。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "C-002",
+      "intent": "complaint",
+      "question": "耳机坏了能退货吗？",
+      "answer_preview": "已为您转接人工客服，请稍候（将保留当前对话上下文）。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "C-003",
+      "intent": "complaint",
+      "question": "我要投诉你们客服态度差。",
+      "answer_preview": "已为您转接人工客服，请稍候（将保留当前对话上下文）。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-001",
+      "intent": "spec",
+      "question": "充满电能连着听多久音乐？",
+      "answer_preview": "- [来源: manual:续航时间] HiTune T3 真无线降噪蓝牙耳机｜续航时间：单次播放音乐约 7 小时，搭配充电盒约 24 小时\n- [来源: manual_t5:续航时间] 绿联 HiTune T5 真无线降噪蓝牙耳机｜续航时",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-002",
+      "intent": "spec",
+      "question": "从没电到充满要等多久？",
+      "answer_preview": "- [来源: manual:耳机充电时长] HiTune T3 真无线降噪蓝牙耳机｜耳机充电时长：1.5 小时\n- [来源: manual_x6:耳机充电时长] 绿联 HiTune X6 开放式运动蓝牙耳机｜耳机充电时长：1.5 小时\n- ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-003",
+      "intent": "spec",
+      "question": "耳机加上盒子一共多重？",
+      "answer_preview": "- [来源: manual:整机重量（含充电盒）] HiTune T3 真无线降噪蓝牙耳机｜整机重量（含充电盒）：约 45g\n- [来源: faq:单只重量] HiTune T3 单只耳机约 4.3g。\n- [来源: manual:单只重量",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-004",
+      "intent": "spec",
+      "question": "单边耳机戴在耳朵上有多沉？",
+      "answer_preview": "- [来源: faq:单只重量] HiTune T3 单只耳机约 4.3g。\n- [来源: manual:蓝牙距离] HiTune T3 真无线降噪蓝牙耳机｜蓝牙距离：10 米\n- [来源: manual:单只重量] HiTune T3 真",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-005",
+      "intent": "spec",
+      "question": "充电盒里能存多少电？",
+      "answer_preview": "- [来源: manual:充电盒电池容量] HiTune T3 真无线降噪蓝牙耳机｜充电盒电池容量：400mAh\n- [来源: manual_t5:充电盒电池容量] 绿联 HiTune T5 真无线降噪蓝牙耳机｜充电盒电池容量：420mA",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-006",
+      "intent": "spec",
+      "question": "一只耳机的电池有多大？",
+      "answer_preview": "- [来源: manual:耳机电池容量] HiTune T3 真无线降噪蓝牙耳机｜耳机电池容量：45mAh\n- [来源: manual:充电盒电池容量] HiTune T3 真无线降噪蓝牙耳机｜充电盒电池容量：400mAh\n- [来源: ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-007",
+      "intent": "spec",
+      "question": "手机放在另一个房间还能连上吗？",
+      "answer_preview": "- [来源: manual:蓝牙距离] HiTune T3 真无线降噪蓝牙耳机｜蓝牙距离：10 米\n- [来源: manual_p3:磁吸使用] 绿联 P3 磁吸无线充电宝 5000mAh｜磁吸使用：支持磁吸的手机可直接吸附，其他手机需搭配",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-008",
+      "intent": "spec",
+      "question": "盒子里都附带了哪些东西？",
+      "answer_preview": "- [来源: manual:包装清单] HiTune T3 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞、USB-C 充电线、说明书、保修卡、包装盒\n- [来源: manual_x6:包装清单] 绿联 HiTune X6 开放式运动蓝牙耳机｜耳机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-009",
+      "intent": "spec",
+      "question": "HiTune T3 能同时连接两台设备吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-010",
+      "intent": "policy",
+      "question": "买回来第七天发现坏了能退吗？",
+      "answer_preview": "- [来源: policy:7 天退换] 自签收日起 7 天内（含第 7 天），产品出现非人为损坏的性能故障，可全额退款、更换同型号同规格产品或免费维修。\n- [来源: policy:7 天无理由退货] 自签收日起 7 天内，商品保持完好、",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-011",
+      "intent": "policy",
+      "question": "用了三个月还能免费修吗？",
+      "answer_preview": "- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线材保修期为 1 年；充电宝按各自说明书标注的保修期执行（P5 为 2 年，P3 为 1 年）。\n- ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-012",
+      "intent": "policy",
+      "question": "想保修得留着哪些东西？",
+      "answer_preview": "- [来源: manual:包装清单] HiTune T3 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞、USB-C 充电线、说明书、保修卡、包装盒\n- [来源: policy:保修凭证] 产品保修卡、销售票据、主机机身 SN 码是产品保修服务凭",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-013",
+      "intent": "spec",
+      "question": "外面很吵时它能把噪音压下去吗？",
+      "answer_preview": "- [来源: manual:降噪] HiTune T3 真无线降噪蓝牙耳机｜降噪：ANC 主动降噪，降噪深度 30dB\n- [来源: faq:ANC 主动降噪] HiTune T3｜通过拾音器采集环境噪音，结合算法产生与噪音相反波形的频谱，",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-014",
+      "intent": "spec",
+      "question": "打电话时对方能听清我说话吗？",
+      "answer_preview": "- [来源: manual:通话降噪] HiTune T3 真无线降噪蓝牙耳机｜通话降噪：AI 通话降噪，通话时降低环境噪音、突出人声\n- [来源: manual:续航时间] HiTune T3 真无线降噪蓝牙耳机｜续航时间：单次播放音乐约",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P-015",
+      "intent": "spec",
+      "question": "听歌时用的是哪种音频编码？",
+      "answer_preview": "- [来源: manual:音频解析] HiTune T3 真无线降噪蓝牙耳机｜音频解析：AAC、SBC\n- [来源: manual_t5:音频解析] 绿联 HiTune T5 真无线降噪蓝牙耳机｜音频解析：AAC、SBC、LDAC\n- [",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-001",
+      "intent": "spec",
+      "question": "充电宝的电池容量是多少？",
+      "answer_preview": "- [来源: powerbank:电池容量] 绿联 P5 自带线充电宝 10000mAh｜电池容量：10000mAh\n- [来源: powerbank:最大输出] 绿联 P5 自带线充电宝 10000mAh｜最大输出：22.5W\n- [来源",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-002",
+      "intent": "spec",
+      "question": "充电宝的额定能量是多少？",
+      "answer_preview": "- [来源: powerbank:额定能量] 绿联 P5 自带线充电宝 10000mAh｜额定能量：37Wh（3.7V）\n- [来源: policy:充电宝携带规定] 额定能量不超过 100Wh 的充电宝可随身带上飞机，禁止托运；乘坐高铁时",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-003",
+      "intent": "spec",
+      "question": "充电宝最大输出功率是多少？",
+      "answer_preview": "- [来源: powerbank:最大输出] 绿联 P5 自带线充电宝 10000mAh｜最大输出：22.5W\n- [来源: powerbank:接口] 绿联 P5 自带线充电宝 10000mAh｜接口：USB-C 双向快充\n- [来源: ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-004",
+      "intent": "spec",
+      "question": "充电宝净重多少？",
+      "answer_preview": "- [来源: powerbank:净重] 绿联 P5 自带线充电宝 10000mAh｜净重：203.4g\n- [来源: powerbank:最大输出] 绿联 P5 自带线充电宝 10000mAh｜最大输出：22.5W\n- [来源: powe",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-005",
+      "intent": "spec",
+      "question": "充电宝尺寸多大？",
+      "answer_preview": "- [来源: powerbank:尺寸] 绿联 P5 自带线充电宝 10000mAh｜尺寸：117.8×72×16.8mm",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-006",
+      "intent": "spec",
+      "question": "充电宝用的什么电芯？",
+      "answer_preview": "- [来源: powerbank:电芯] 绿联 P5 自带线充电宝 10000mAh｜电芯：亿纬锂能电芯\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为准。\n-",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-007",
+      "intent": "spec",
+      "question": "充电宝快充速度多少？",
+      "answer_preview": "- [来源: powerbank:快充速度] 绿联 P5 自带线充电宝 10000mAh｜快充速度：30 分钟为 iPhone 17 充约 58%\n- [来源: powerbank:最大输出] 绿联 P5 自带线充电宝 10000mAh｜最",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-008",
+      "intent": "spec",
+      "question": "充电宝能充几次手机？",
+      "answer_preview": "- [来源: powerbank:充电次数] 绿联 P5 自带线充电宝 10000mAh｜充电次数：10000mAh 可充约 1.85 次\n- [来源: powerbank:智能管理] 绿联 P5 自带线充电宝 10000mAh｜智能管理：",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-009",
+      "intent": "spec",
+      "question": "充电宝能带上飞机吗？",
+      "answer_preview": "- [来源: powerbank:认证] 绿联 P5 自带线充电宝 10000mAh｜认证：新国标 3C 认证，可上飞机高铁\n- [来源: policy:充电宝携带规定] 额定能量不超过 100Wh 的充电宝可随身带上飞机，禁止托运；乘坐高",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-010",
+      "intent": "spec",
+      "question": "充电宝的型号是什么？",
+      "answer_preview": "- [来源: powerbank:型号] 绿联 P5 自带线充电宝 10000mAh｜型号：PB549\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为准。\n- ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-011",
+      "intent": "policy",
+      "question": "充电宝保修多久？",
+      "answer_preview": "- [来源: powerbank:保修] 绿联 P5 自带线充电宝 10000mAh｜保修：2 年\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-012",
+      "intent": "spec",
+      "question": "充电宝自带数据线吗？",
+      "answer_preview": "- [来源: powerbank:自带线] 绿联 P5 自带线充电宝 10000mAh｜自带线：USB-C 线\n- [来源: powerbank:智能管理] 绿联 P5 自带线充电宝 10000mAh｜智能管理：BMS 智能管理，可通过绿联",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-013",
+      "intent": "spec",
+      "question": "充电宝的品名是什么？",
+      "answer_preview": "- [来源: powerbank:品名] 品名：绿联 P5 自带线充电宝 10000mAh\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为准。\n- [来源: p",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-014",
+      "intent": "spec",
+      "question": "充电宝能充满几个手机？",
+      "answer_preview": "- [来源: powerbank:充电次数] 绿联 P5 自带线充电宝 10000mAh｜充电次数：10000mAh 可充约 1.85 次\n- [来源: powerbank:智能管理] 绿联 P5 自带线充电宝 10000mAh｜智能管理：",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-015",
+      "intent": "spec",
+      "question": "充电宝多大个儿？",
+      "answer_preview": "- [来源: powerbank:尺寸] 绿联 P5 自带线充电宝 10000mAh｜尺寸：117.8×72×16.8mm",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "PB-016",
+      "intent": "spec",
+      "question": "充电宝沉不沉？",
+      "answer_preview": "- [来源: powerbank:净重] 绿联 P5 自带线充电宝 10000mAh｜净重：203.4g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-001",
+      "intent": "spec",
+      "question": "那整机重量呢？",
+      "answer_preview": "- [来源: manual:整机重量（含充电盒）] HiTune T3 真无线降噪蓝牙耳机｜整机重量（含充电盒）：约 45g\n- [来源: manual:单只重量] HiTune T3 真无线降噪蓝牙耳机｜单只重量：约 4.3g\n- [来源",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-002",
+      "intent": "spec",
+      "question": "那它能带上飞机吗？",
+      "answer_preview": "- [来源: powerbank:认证] 绿联 P5 自带线充电宝 10000mAh｜认证：新国标 3C 认证，可上飞机高铁\n- [来源: policy:充电宝携带规定] 额定能量不超过 100Wh 的充电宝可随身带上飞机，禁止托运；乘坐高",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-003",
+      "intent": "spec",
+      "question": "那耳机电池容量呢？",
+      "answer_preview": "- [来源: manual:耳机电池容量] HiTune T3 真无线降噪蓝牙耳机｜耳机电池容量：45mAh\n- [来源: manual:充电盒电池容量] HiTune T3 真无线降噪蓝牙耳机｜充电盒电池容量：400mAh\n- [来源: ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-004",
+      "intent": "policy",
+      "question": "那它保修多久？",
+      "answer_preview": "- [来源: powerbank:保修] 绿联 P5 自带线充电宝 10000mAh｜保修：2 年\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-005",
+      "intent": "spec",
+      "question": "那这个充电宝快充多少瓦？",
+      "answer_preview": "- [来源: powerbank:最大输出] 绿联 P5 自带线充电宝 10000mAh｜最大输出：22.5W\n- [来源: powerbank:快充速度] 绿联 P5 自带线充电宝 10000mAh｜快充速度：30 分钟为 iPhone ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-006",
+      "intent": "spec",
+      "question": "那支持哪些音频编码？",
+      "answer_preview": "- [来源: manual:音频解析] HiTune T3 真无线降噪蓝牙耳机｜音频解析：AAC、SBC\n- [来源: manual:包装清单] HiTune T3 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞、USB-C 充电线、说明书、保修卡",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "AP-001",
+      "intent": "spec",
+      "question": "那它多重",
+      "answer_preview": "- [来源: faq:单只重量] HiTune T3 单只耳机约 4.3g。\n- [来源: manual:单只重量] HiTune T3 真无线降噪蓝牙耳机｜单只重量：约 4.3g\n- [来源: manual:整机重量（含充电盒）] HiT",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "AP-002",
+      "intent": "spec",
+      "question": "那它多重",
+      "answer_preview": "- [来源: powerbank:净重] 绿联 P5 自带线充电宝 10000mAh｜净重：203.4g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "RC-001",
+      "intent": "recommend",
+      "question": "有什么耳机推荐",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 HiTune T3 真无线降噪蓝牙耳机（参考价 199 元），特点：ANC 降噪、单只 4.3g、7 小时续航",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "RC-002",
+      "intent": "recommend",
+      "question": "有什么充电宝推荐",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 P5 自带线充电宝 10000mAh（参考价 129 元），特点：10000mAh、22.5W 快充、可上飞机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "F-001",
+      "intent": "spec",
+      "question": "耳机是什么牌子的？",
+      "answer_preview": "- [来源: manual:品牌] HiTune T3 真无线降噪蓝牙耳机｜品牌：UGREEN 绿联\n- [来源: faq:蓝牙版本] HiTune T3 蓝牙版本 5.3。\n- [来源: manual:蓝牙版本] HiTune T3 真无",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "F-002",
+      "intent": "spec",
+      "question": "耳机支持哪些蓝牙协议？",
+      "answer_preview": "- [来源: manual:蓝牙协议] HiTune T3 真无线降噪蓝牙耳机｜蓝牙协议：HFP、A2DP、AVRCP\n- [来源: manual:包装清单] HiTune T3 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞、USB-C 充电线、",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "F-003",
+      "intent": "spec",
+      "question": "充电盒单独充满要多久？",
+      "answer_preview": "- [来源: manual:充电盒充电时长] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电时长：2 小时\n- [来源: manual:耳机充电时长] HiTune T3 真无线降噪蓝牙耳机｜耳机充电时长：1.5 小时\n- [来源: m",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "F-004",
+      "intent": "spec",
+      "question": "充电宝的接口是什么？",
+      "answer_preview": "- [来源: powerbank:接口] 绿联 P5 自带线充电宝 10000mAh｜接口：USB-C 双向快充\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "F-005",
+      "intent": "spec",
+      "question": "充电宝有控温功能吗？",
+      "answer_preview": "- [来源: powerbank:控温] 绿联 P5 自带线充电宝 10000mAh｜控温：自研双 NTC 控温系统",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "F-006",
+      "intent": "spec",
+      "question": "充电宝能连 App 看电池数据吗？",
+      "answer_preview": "- [来源: powerbank:智能管理] 绿联 P5 自带线充电宝 10000mAh｜智能管理：BMS 智能管理，可通过绿联智联 APP 查看电池数据\n- [来源: powerbank:自带线] 绿联 P5 自带线充电宝 10000mA",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "F-007",
+      "intent": "spec",
+      "question": "充电宝是哪个品牌的？",
+      "answer_preview": "- [来源: powerbank:品牌] 绿联 P5 自带线充电宝 10000mAh｜品牌：UGREEN 绿联",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "Q-001",
+      "intent": "spec",
+      "question": "耳机连蓝牙是几点几的？",
+      "answer_preview": "- [来源: faq:蓝牙版本] HiTune T3 蓝牙版本 5.3。\n- [来源: manual:蓝牙版本] HiTune T3 真无线降噪蓝牙耳机｜蓝牙版本：5.3\n- [来源: policy:客服时间] 在线客服服务时间为每天 9:",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "Q-002",
+      "intent": "spec",
+      "question": "耳机降噪能降多少分贝？",
+      "answer_preview": "- [来源: faq:降噪深度] HiTune T3 的 ANC 主动降噪深度为 30dB。\n- [来源: manual:耳机电池容量] HiTune T3 真无线降噪蓝牙耳机｜耳机电池容量：45mAh\n- [来源: manual:充电盒电",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "Q-003",
+      "intent": "spec",
+      "question": "耳机喇叭单元多大？",
+      "answer_preview": "- [来源: manual:单元] HiTune T3 真无线降噪蓝牙耳机｜单元：10mm 复合动圈单元\n- [来源: manual:耳机电池容量] HiTune T3 真无线降噪蓝牙耳机｜耳机电池容量：45mAh\n- [来源: manua",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "Q-004",
+      "intent": "spec",
+      "question": "耳机充电用哪个口？",
+      "answer_preview": "- [来源: faq:充电口] HiTune T3 充电盒使用 USB-C 充电口。\n- [来源: manual:充电盒充电口] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电口：USB-C\n- [来源: manual:品牌] HiTu",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "Q-005",
+      "intent": "spec",
+      "question": "耳机是啥牌子的？",
+      "answer_preview": "- [来源: manual:品牌] HiTune T3 真无线降噪蓝牙耳机｜品牌：UGREEN 绿联",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "Q-006",
+      "intent": "spec",
+      "question": "充电宝插口是啥样的？",
+      "answer_preview": "- [来源: powerbank:接口] 绿联 P5 自带线充电宝 10000mAh｜接口：USB-C 双向快充",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "Q-007",
+      "intent": "spec",
+      "question": "充电宝会不会发烫？",
+      "answer_preview": "- [来源: powerbank:控温] 绿联 P5 自带线充电宝 10000mAh｜控温：自研双 NTC 控温系统",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "Q-008",
+      "intent": "spec",
+      "question": "充电宝能用手机看电量吗？",
+      "answer_preview": "- [来源: powerbank:智能管理] 绿联 P5 自带线充电宝 10000mAh｜智能管理：BMS 智能管理，可通过绿联智联 APP 查看电池数据\n- [来源: powerbank:充电次数] 绿联 P5 自带线充电宝 10000m",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-007",
+      "intent": "spec",
+      "question": "那它充电要多久？",
+      "answer_preview": "- [来源: manual:耳机充电时长] HiTune T3 真无线降噪蓝牙耳机｜耳机充电时长：1.5 小时\n- [来源: manual:充电盒充电时长] HiTune T3 真无线降噪蓝牙耳机｜充电盒充电时长：2 小时\n- [来源: m",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-008",
+      "intent": "policy",
+      "question": "那它保修多久？",
+      "answer_preview": "- [来源: powerbank:保修] 绿联 P5 自带线充电宝 10000mAh｜保修：2 年\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-009",
+      "intent": "spec",
+      "question": "那它充电盒电池多大？",
+      "answer_preview": "- [来源: manual:充电盒电池容量] HiTune T3 真无线降噪蓝牙耳机｜充电盒电池容量：400mAh\n- [来源: manual:耳机电池容量] HiTune T3 真无线降噪蓝牙耳机｜耳机电池容量：45mAh\n- [来源: ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-010",
+      "intent": "spec",
+      "question": "那它额定能量呢？",
+      "answer_preview": "- [来源: powerbank:额定能量] 绿联 P5 自带线充电宝 10000mAh｜额定能量：37Wh（3.7V）\n- [来源: policy:充电宝携带规定] 额定能量不超过 100Wh 的充电宝可随身带上飞机，禁止托运；乘坐高铁时",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-011",
+      "intent": "spec",
+      "question": "那充电宝能带上飞机吗？",
+      "answer_preview": "- [来源: powerbank:认证] 绿联 P5 自带线充电宝 10000mAh｜认证：新国标 3C 认证，可上飞机高铁\n- [来源: policy:充电宝携带规定] 额定能量不超过 100Wh 的充电宝可随身带上飞机，禁止托运；乘坐高",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT-012",
+      "intent": "spec",
+      "question": "那它多重？",
+      "answer_preview": "- [来源: faq:单只重量] HiTune T3 单只耳机约 4.3g。\n- [来源: manual:单只重量] HiTune T3 真无线降噪蓝牙耳机｜单只重量：约 4.3g\n- [来源: manual:整机重量（含充电盒）] HiT",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-006",
+      "intent": "spec",
+      "question": "HiTune T3 能当充电宝给手机充电吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-007",
+      "intent": "spec",
+      "question": "P5 充电宝能放音乐吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-008",
+      "intent": "spec",
+      "question": "HiTune T3 支持有线连接吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-009",
+      "intent": "spec",
+      "question": "P5 充电宝有蓝牙功能吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS-010",
+      "intent": "spec",
+      "question": "HiTune T3 能防水吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "RC-003",
+      "intent": "recommend",
+      "question": "推荐几款耳机",
+      "answer_preview": "- [来源: 商品目录] 目前共有 3 款耳机：绿联 HiTune T3 真无线降噪蓝牙耳机、绿联 HiTune T5 真无线降噪蓝牙耳机、绿联 HiTune X6 开放式运动蓝牙耳机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "RC-004",
+      "intent": "recommend",
+      "question": "现在有几款充电宝",
+      "answer_preview": "- [来源: 商品目录] 目前共有 2 款充电宝：绿联 P5 自带线充电宝 10000mAh、绿联 P3 磁吸无线充电宝 5000mAh",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-001",
+      "intent": "spec",
+      "question": "HiTune T5 的蓝牙版本是多少？",
+      "answer_preview": "- [来源: faq:T5 蓝牙版本] HiTune T5 蓝牙版本为 5.4。\n- [来源: manual_t5:蓝牙版本] 绿联 HiTune T5 真无线降噪蓝牙耳机｜蓝牙版本：5.4\n- [来源: manual_t5:耳机电池容量]",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-002",
+      "intent": "spec",
+      "question": "HiTune T5 的降噪深度是多少？",
+      "answer_preview": "- [来源: faq:T5 降噪深度] HiTune T5 的 ANC 主动降噪深度为 42dB。\n- [来源: manual_t5:降噪] 绿联 HiTune T5 真无线降噪蓝牙耳机｜降噪：ANC 主动降噪，降噪深度 42dB\n- [来",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-003",
+      "intent": "spec",
+      "question": "HiTune T5 续航多久？",
+      "answer_preview": "- [来源: manual_t5:续航时间] 绿联 HiTune T5 真无线降噪蓝牙耳机｜续航时间：单次播放音乐约 8 小时，搭配充电盒约 32 小时\n- [来源: manual_t5:耳机充电时长] 绿联 HiTune T5 真无线降噪",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-004",
+      "intent": "spec",
+      "question": "HiTune T5 单只耳机有多重？",
+      "answer_preview": "- [来源: manual_t5:单只重量] 绿联 HiTune T5 真无线降噪蓝牙耳机｜单只重量：约 4.8g\n- [来源: manual_t5:整机重量（含充电盒）] 绿联 HiTune T5 真无线降噪蓝牙耳机｜整机重量（含充电盒）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-005",
+      "intent": "spec",
+      "question": "HiTune T5 整机重量是多少？",
+      "answer_preview": "- [来源: manual_t5:整机重量（含充电盒）] 绿联 HiTune T5 真无线降噪蓝牙耳机｜整机重量（含充电盒）：约 47g\n- [来源: manual_t5:单只重量] 绿联 HiTune T5 真无线降噪蓝牙耳机｜单只重量：",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-006",
+      "intent": "spec",
+      "question": "HiTune T5 能同时连接两台设备吗？",
+      "answer_preview": "- [来源: faq:T5 多点连接] HiTune T5 支持蓝牙多点连接，可同时连接两台设备。\n- [来源: manual_t5:蓝牙多点连接] 绿联 HiTune T5 真无线降噪蓝牙耳机｜蓝牙多点连接：支持同时连接两台设备\n- [来",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-007",
+      "intent": "spec",
+      "question": "HiTune T5 的 App 能做什么？",
+      "answer_preview": "- [来源: manual_t5:App 调节] 绿联 HiTune T5 真无线降噪蓝牙耳机｜App 调节：支持绿联智联 APP，可切换降噪模式、调节 EQ 和升级固件\n- [来源: faq:T5 App 功能] HiTune T5 支持",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-008",
+      "intent": "spec",
+      "question": "HiTune T5 支持哪些音频编码？",
+      "answer_preview": "- [来源: manual_t5:音频解析] 绿联 HiTune T5 真无线降噪蓝牙耳机｜音频解析：AAC、SBC、LDAC\n- [来源: manual_t5:包装清单] 绿联 HiTune T5 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞（",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-009",
+      "intent": "spec",
+      "question": "HiTune T5 耳机充电要多久？",
+      "answer_preview": "- [来源: manual_t5:耳机充电时长] 绿联 HiTune T5 真无线降噪蓝牙耳机｜耳机充电时长：1.5 小时\n- [来源: manual_t5:续航时间] 绿联 HiTune T5 真无线降噪蓝牙耳机｜续航时间：单次播放音乐约",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-010",
+      "intent": "spec",
+      "question": "HiTune T5 的型号是什么？",
+      "answer_preview": "- [来源: manual_t5:型号] 绿联 HiTune T5 真无线降噪蓝牙耳机｜型号：WS209\n- [来源: manual_t5:蓝牙版本] 绿联 HiTune T5 真无线降噪蓝牙耳机｜蓝牙版本：5.4\n- [来源: polic",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-011",
+      "intent": "spec",
+      "question": "HiTune T5 包装里有哪些东西？",
+      "answer_preview": "- [来源: manual_t5:包装清单] 绿联 HiTune T5 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞（S/M/L）、USB-C 充电线、说明书、保修卡、包装盒\n- [来源: policy:包装破损] 签收时发现外包装严重破损，请拍",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "T5-012",
+      "intent": "spec",
+      "question": "HiTune T5 耳机电池容量多大？",
+      "answer_preview": "- [来源: manual_t5:耳机电池容量] 绿联 HiTune T5 真无线降噪蓝牙耳机｜耳机电池容量：50mAh\n- [来源: manual_t5:充电盒电池容量] 绿联 HiTune T5 真无线降噪蓝牙耳机｜充电盒电池容量：42",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-001",
+      "intent": "spec",
+      "question": "HiTune X6 的蓝牙版本是多少？",
+      "answer_preview": "- [来源: manual_x6:蓝牙版本] 绿联 HiTune X6 开放式运动蓝牙耳机｜蓝牙版本：5.3\n- [来源: manual_x6:蓝牙距离] 绿联 HiTune X6 开放式运动蓝牙耳机｜蓝牙距离：10 米\n- [来源: ma",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-002",
+      "intent": "spec",
+      "question": "HiTune X6 的防水等级是多少？",
+      "answer_preview": "- [来源: manual_x6:防水等级] 绿联 HiTune X6 开放式运动蓝牙耳机｜防水等级：IPX5 生活防水（IPX5 为防喷水等级，不可游泳或泡水）\n- [来源: faq:X6 防水等级] HiTune X6 支持 IPX5 ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-003",
+      "intent": "spec",
+      "question": "HiTune X6 是怎么佩戴的？",
+      "answer_preview": "- [来源: manual_x6:佩戴方式] 绿联 HiTune X6 开放式运动蓝牙耳机｜佩戴方式：开放式挂耳不入耳佩戴，不进入耳道\n- [来源: faq:X6 佩戴方式] HiTune X6 采用开放式挂耳不入耳佩戴，不进入耳道，适合运",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-004",
+      "intent": "spec",
+      "question": "HiTune X6 续航多久？",
+      "answer_preview": "- [来源: manual_x6:续航时间] 绿联 HiTune X6 开放式运动蓝牙耳机｜续航时间：单次播放音乐约 10 小时，搭配充电盒约 40 小时\n- [来源: faq:X6 续航时间] HiTune X6 单次播放音乐约 10 小",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-005",
+      "intent": "spec",
+      "question": "HiTune X6 单只耳机有多重？",
+      "answer_preview": "- [来源: manual_x6:单只重量] 绿联 HiTune X6 开放式运动蓝牙耳机｜单只重量：约 8.5g\n- [来源: manual_x6:整机重量（含充电盒）] 绿联 HiTune X6 开放式运动蓝牙耳机｜整机重量（含充电盒）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-006",
+      "intent": "spec",
+      "question": "HiTune X6 整机重量是多少？",
+      "answer_preview": "- [来源: manual_x6:整机重量（含充电盒）] 绿联 HiTune X6 开放式运动蓝牙耳机｜整机重量（含充电盒）：约 68g\n- [来源: manual_x6:单只重量] 绿联 HiTune X6 开放式运动蓝牙耳机｜单只重量：",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-007",
+      "intent": "spec",
+      "question": "HiTune X6 的发声单元多大？",
+      "answer_preview": "- [来源: manual_x6:单元] 绿联 HiTune X6 开放式运动蓝牙耳机｜单元：15mm 跑道型动圈单元",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-008",
+      "intent": "spec",
+      "question": "HiTune X6 适合运动时戴吗？",
+      "answer_preview": "- [来源: faq:X6 佩戴方式] HiTune X6 采用开放式挂耳不入耳佩戴，不进入耳道，适合运动时使用。\n- [来源: manual_x6:运动场景] 绿联 HiTune X6 开放式运动蓝牙耳机｜运动场景：适合跑步、骑行和健身，",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-009",
+      "intent": "spec",
+      "question": "HiTune X6 的型号是什么？",
+      "answer_preview": "- [来源: manual_x6:型号] 绿联 HiTune X6 开放式运动蓝牙耳机｜型号：WS320\n- [来源: manual_x6:蓝牙版本] 绿联 HiTune X6 开放式运动蓝牙耳机｜蓝牙版本：5.3\n- [来源: polic",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-010",
+      "intent": "spec",
+      "question": "HiTune X6 充电盒电池容量多大？",
+      "answer_preview": "- [来源: manual_x6:充电盒电池容量] 绿联 HiTune X6 开放式运动蓝牙耳机｜充电盒电池容量：600mAh\n- [来源: manual_x6:耳机电池容量] 绿联 HiTune X6 开放式运动蓝牙耳机｜耳机电池容量：7",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "X6-011",
+      "intent": "spec",
+      "question": "HiTune X6 有主动降噪吗？",
+      "answer_preview": "- [来源: manual_x6:降噪] 绿联 HiTune X6 开放式运动蓝牙耳机｜降噪：开放式不入耳设计，无 ANC 主动降噪\n- [来源: manual_x6:通话降噪] 绿联 HiTune X6 开放式运动蓝牙耳机｜通话降噪：双麦",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-001",
+      "intent": "spec",
+      "question": "P3 充电宝的电池容量是多少？",
+      "answer_preview": "- [来源: manual_p3:电池容量] 绿联 P3 磁吸无线充电宝 5000mAh｜电池容量：5000mAh\n- [来源: manual_p3:无线输出] 绿联 P3 磁吸无线充电宝 5000mAh｜无线输出：15W 磁吸无线充电\n-",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-002",
+      "intent": "spec",
+      "question": "P3 充电宝的额定能量是多少？",
+      "answer_preview": "- [来源: manual_p3:额定能量] 绿联 P3 磁吸无线充电宝 5000mAh｜额定能量：19.25Wh（3.7V）\n- [来源: faq:P3 上飞机] P3 额定能量 19.25Wh，通过 3C 认证，可随身带上飞机。\n- [",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-003",
+      "intent": "spec",
+      "question": "P3 磁吸无线充电功率是多少？",
+      "answer_preview": "- [来源: manual_p3:无线输出] 绿联 P3 磁吸无线充电宝 5000mAh｜无线输出：15W 磁吸无线充电\n- [来源: faq:P3 磁吸兼容] P3 支持 15W 磁吸无线充电，支持磁吸的手机可直接吸附，其他手机需搭配磁吸",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-004",
+      "intent": "spec",
+      "question": "P3 充电宝净重多少？",
+      "answer_preview": "- [来源: manual_p3:净重] 绿联 P3 磁吸无线充电宝 5000mAh｜净重：137g\n- [来源: manual_p3:无线输出] 绿联 P3 磁吸无线充电宝 5000mAh｜无线输出：15W 磁吸无线充电",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-005",
+      "intent": "spec",
+      "question": "P3 充电宝尺寸多大？",
+      "answer_preview": "- [来源: manual_p3:尺寸] 绿联 P3 磁吸无线充电宝 5000mAh｜尺寸：97×65×14mm",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-006",
+      "intent": "spec",
+      "question": "P3 充电宝能给耳机充电吗？",
+      "answer_preview": "- [来源: manual_p3:智能管理] 绿联 P3 磁吸无线充电宝 5000mAh｜智能管理：BMS 智能管理，支持低电流模式为耳机充电\n- [来源: policy:充电宝携带规定] 额定能量不超过 100Wh 的充电宝可随身带上飞机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-007",
+      "intent": "policy",
+      "question": "P3 充电宝保修多久？",
+      "answer_preview": "- [来源: manual_p3:保修] 绿联 P3 磁吸无线充电宝 5000mAh｜保修：1 年\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-008",
+      "intent": "spec",
+      "question": "P3 充电宝能带上飞机吗？",
+      "answer_preview": "- [来源: manual_p3:认证] 绿联 P3 磁吸无线充电宝 5000mAh｜认证：新国标 3C 认证，可上飞机高铁\n- [来源: faq:P3 上飞机] P3 额定能量 19.25Wh，通过 3C 认证，可随身带上飞机。\n- [来",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-009",
+      "intent": "spec",
+      "question": "P3 充电宝的型号是什么？",
+      "answer_preview": "- [来源: manual_p3:型号] 绿联 P3 磁吸无线充电宝 5000mAh｜型号：PB508\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为准。\n- ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-010",
+      "intent": "spec",
+      "question": "P3 磁吸兼容哪些手机？",
+      "answer_preview": "- [来源: manual_p3:磁吸使用] 绿联 P3 磁吸无线充电宝 5000mAh｜磁吸使用：支持磁吸的手机可直接吸附，其他手机需搭配磁吸手机壳\n- [来源: faq:P3 磁吸兼容] P3 支持 15W 磁吸无线充电，支持磁吸的手机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P3-011",
+      "intent": "spec",
+      "question": "P3 充电宝是什么品牌？",
+      "answer_preview": "- [来源: manual_p3:品牌] 绿联 P3 磁吸无线充电宝 5000mAh｜品牌：UGREEN 绿联\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为准",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-001",
+      "intent": "spec",
+      "question": "65W 充电器最大输出是多少？",
+      "answer_preview": "- [来源: manual_gan65:最大输出] 绿联 65W 氮化镓充电器｜最大输出：65W\n- [来源: manual_gan65:功率分配] 绿联 65W 氮化镓充电器｜功率分配：单口最高 65W，多口同时输出时智能分配",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-002",
+      "intent": "spec",
+      "question": "65W 充电器有几个接口？",
+      "answer_preview": "- [来源: manual_gan65:接口] 绿联 65W 氮化镓充电器｜接口：2 个 USB-C + 1 个 USB-A\n- [来源: manual_gan65:功率分配] 绿联 65W 氮化镓充电器｜功率分配：单口最高 65W，多口同",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-003",
+      "intent": "spec",
+      "question": "65W 充电器能充笔记本电脑吗？",
+      "answer_preview": "- [来源: manual_gan65:兼容设备] 绿联 65W 氮化镓充电器｜兼容设备：手机、平板、Switch、部分轻薄笔记本电脑\n- [来源: manual_gan65:最大输出] 绿联 65W 氮化镓充电器｜最大输出：65W",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-004",
+      "intent": "spec",
+      "question": "65W 充电器有多重？",
+      "answer_preview": "- [来源: manual_gan65:重量] 绿联 65W 氮化镓充电器｜重量：约 115g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-005",
+      "intent": "spec",
+      "question": "65W 充电器的插脚能折叠吗？",
+      "answer_preview": "- [来源: manual_gan65:插脚] 绿联 65W 氮化镓充电器｜插脚：可折叠美规插脚",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-006",
+      "intent": "spec",
+      "question": "65W 充电器支持哪些快充协议？",
+      "answer_preview": "- [来源: manual_gan65:快充协议] 绿联 65W 氮化镓充电器｜快充协议：PD 3.0、QC 4+、PPS、SCP\n- [来源: faq:65W 充电器兼容性] 65W 充电器｜65W 氮化镓充电器支持 PD、QC、PPS ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-007",
+      "intent": "policy",
+      "question": "65W 充电器保修多久？",
+      "answer_preview": "- [来源: manual_gan65:保修] 绿联 65W 氮化镓充电器｜保修：1 年\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线材保修期为",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-008",
+      "intent": "spec",
+      "question": "65W 充电器的型号是什么？",
+      "answer_preview": "- [来源: manual_gan65:型号] 绿联 65W 氮化镓充电器｜型号：CD265\n- [来源: manual_gan65:兼容设备] 绿联 65W 氮化镓充电器｜兼容设备：手机、平板、Switch、部分轻薄笔记本电脑\n- [来源",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G65-009",
+      "intent": "spec",
+      "question": "65W 充电器能给 Switch 充电吗？",
+      "answer_preview": "- [来源: manual_gan65:兼容设备] 绿联 65W 氮化镓充电器｜兼容设备：手机、平板、Switch、部分轻薄笔记本电脑\n- [来源: faq:65W 充电器兼容性] 65W 充电器｜65W 氮化镓充电器支持 PD、QC、PP",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G100-001",
+      "intent": "spec",
+      "question": "100W 充电器最大输出是多少？",
+      "answer_preview": "- [来源: manual_gan100:最大输出] 绿联 100W 氮化镓充电器｜最大输出：100W\n- [来源: manual_gan100:功率分配] 绿联 100W 氮化镓充电器｜功率分配：单口最高 100W，多口同时输出时智能分配",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G100-002",
+      "intent": "spec",
+      "question": "100W 充电器有几个接口？",
+      "answer_preview": "- [来源: manual_gan100:接口] 绿联 100W 氮化镓充电器｜接口：3 个 USB-C + 1 个 USB-A\n- [来源: faq:100W 充电器接口] 100W 充电器｜100W 氮化镓充电器有 3 个 USB-C ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G100-003",
+      "intent": "spec",
+      "question": "100W 充电器有多重？",
+      "answer_preview": "- [来源: manual_gan100:重量] 绿联 100W 氮化镓充电器｜重量：约 210g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G100-004",
+      "intent": "spec",
+      "question": "100W 充电器能充笔记本电脑吗？",
+      "answer_preview": "- [来源: manual_gan100:兼容设备] 绿联 100W 氮化镓充电器｜兼容设备：笔记本电脑、平板、手机、Switch\n- [来源: manual_gan100:最大输出] 绿联 100W 氮化镓充电器｜最大输出：100W",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G100-005",
+      "intent": "spec",
+      "question": "100W 充电器支持哪些快充协议？",
+      "answer_preview": "- [来源: manual_gan100:快充协议] 绿联 100W 氮化镓充电器｜快充协议：PD 3.0、QC 4+、PPS、SCP\n- [来源: policy:发票类型] 支持开具电子普通发票和增值税专用发票，抬头和税号需在下单时填写或",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G100-006",
+      "intent": "spec",
+      "question": "100W 充电器的插脚能折叠吗？",
+      "answer_preview": "- [来源: manual_gan100:插脚] 绿联 100W 氮化镓充电器｜插脚：可折叠插脚",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G100-007",
+      "intent": "spec",
+      "question": "100W 充电器的型号是什么？",
+      "answer_preview": "- [来源: manual_gan100:型号] 绿联 100W 氮化镓充电器｜型号：CD226\n- [来源: manual_gan100:兼容设备] 绿联 100W 氮化镓充电器｜兼容设备：笔记本电脑、平板、手机、Switch\n- [来源",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "G100-008",
+      "intent": "spec",
+      "question": "100W 充电器能给 Switch 充电吗？",
+      "answer_preview": "- [来源: manual_gan100:兼容设备] 绿联 100W 氮化镓充电器｜兼容设备：笔记本电脑、平板、手机、Switch\n- [来源: faq:100W 充电器接口] 100W 充电器｜100W 氮化镓充电器有 3 个 USB-C",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-001",
+      "intent": "spec",
+      "question": "10 合 1 扩展坞的视频输出最高支持多少？",
+      "answer_preview": "- [来源: faq:扩展坞视频输出] 10 合 1 扩展坞通过 HDMI 2.0 输出视频，最高支持 4K 60Hz。\n- [来源: manual_dock:视频输出] 绿联 10 合 1 USB-C 扩展坞｜视频输出：HDMI 2.0，",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-002",
+      "intent": "spec",
+      "question": "扩展坞有几个 USB 接口？",
+      "answer_preview": "- [来源: manual_dock:USB 接口] 绿联 10 合 1 USB-C 扩展坞｜USB 接口：2 个 USB-A 3.2 Gen1（5Gbps）+ 1 个 USB-C 3.2 Gen1（5Gbps）\n- [来源: manual",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-003",
+      "intent": "spec",
+      "question": "扩展坞有网口吗？",
+      "answer_preview": "- [来源: manual_dock:网口] 绿联 10 合 1 USB-C 扩展坞｜网口：千兆以太网 RJ45",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-004",
+      "intent": "spec",
+      "question": "扩展坞能读 SD 卡吗？",
+      "answer_preview": "- [来源: manual_dock:读卡器] 绿联 10 合 1 USB-C 扩展坞｜读卡器：SD 3.0 与 TF 3.0 卡槽",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-005",
+      "intent": "spec",
+      "question": "扩展坞支持多大功率的 PD 供电？",
+      "answer_preview": "- [来源: faq:扩展坞供电] 扩展坞支持 USB-C PD 100W 输入，扩展坞自身占用约 15W，其余功率可用于主机充电。\n- [来源: manual_dock:供电] 绿联 10 合 1 USB-C 扩展坞｜供电：USB-C P",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-006",
+      "intent": "spec",
+      "question": "扩展坞兼容 Mac 吗？",
+      "answer_preview": "- [来源: manual_dock:兼容系统] 绿联 10 合 1 USB-C 扩展坞｜兼容系统：Windows、macOS、Linux、部分 Android 设备",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-007",
+      "intent": "spec",
+      "question": "扩展坞的线有多长？",
+      "answer_preview": "- [来源: manual_dock:线长] 绿联 10 合 1 USB-C 扩展坞｜线长：约 18cm\n- [来源: manual_dock:重量] 绿联 10 合 1 USB-C 扩展坞｜重量：约 125g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-008",
+      "intent": "spec",
+      "question": "扩展坞的型号是什么？",
+      "answer_preview": "- [来源: manual_dock:型号] 绿联 10 合 1 USB-C 扩展坞｜型号：CM498\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为准。\n- ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-009",
+      "intent": "spec",
+      "question": "扩展坞能接 4K 显示器吗？",
+      "answer_preview": "- [来源: manual_dock:视频输出] 绿联 10 合 1 USB-C 扩展坞｜视频输出：HDMI 2.0，最高 4K 60Hz\n- [来源: faq:扩展坞视频输出] 10 合 1 扩展坞通过 HDMI 2.0 输出视频，最高支",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-010",
+      "intent": "spec",
+      "question": "扩展坞输出视频需要主机支持什么？",
+      "answer_preview": "- [来源: manual_dock:使用提示] 绿联 10 合 1 USB-C 扩展坞｜使用提示：视频输出需要主机 USB-C 口支持 DisplayPort Alt Mode\n- [来源: faq:扩展坞视频输出] 10 合 1 扩展坞",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "DOCK-011",
+      "intent": "spec",
+      "question": "扩展坞有多重？",
+      "answer_preview": "- [来源: manual_dock:重量] 绿联 10 合 1 USB-C 扩展坞｜重量：约 125g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-001",
+      "intent": "spec",
+      "question": "HDMI 线有多长？",
+      "answer_preview": "- [来源: manual_hdmi:线长] 绿联 8K HDMI 2.1 视频线｜线长：2 米",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-002",
+      "intent": "spec",
+      "question": "HDMI 线的带宽是多少？",
+      "answer_preview": "- [来源: manual_hdmi:带宽] 绿联 8K HDMI 2.1 视频线｜带宽：48Gbps",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-003",
+      "intent": "spec",
+      "question": "HDMI 线支持 8K 吗？",
+      "answer_preview": "- [来源: manual_hdmi:分辨率支持] 绿联 8K HDMI 2.1 视频线｜分辨率支持：8K 60Hz、4K 120Hz、2K 144Hz\n- [来源: faq:HDMI 线 8K 条件] HDMI 线｜HDMI 视频线支持 ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-004",
+      "intent": "spec",
+      "question": "HDMI 线支持 4K 120Hz 吗？",
+      "answer_preview": "- [来源: manual_hdmi:分辨率支持] 绿联 8K HDMI 2.1 视频线｜分辨率支持：8K 60Hz、4K 120Hz、2K 144Hz\n- [来源: faq:HDMI 线 8K 条件] HDMI 线｜HDMI 视频线支持 ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-005",
+      "intent": "spec",
+      "question": "HDMI 线支持 HDR 吗？",
+      "answer_preview": "- [来源: manual_hdmi:HDR 支持] 绿联 8K HDMI 2.1 视频线｜HDR 支持：HDR10、Dolby Vision\n- [来源: faq:HDMI 线 8K 条件] HDMI 线｜HDMI 视频线支持 8K 60",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-006",
+      "intent": "spec",
+      "question": "HDMI 线支持 eARC 吗？",
+      "answer_preview": "- [来源: manual_hdmi:音频回传] 绿联 8K HDMI 2.1 视频线｜音频回传：eARC\n- [来源: manual_hdmi:分辨率支持] 绿联 8K HDMI 2.1 视频线｜分辨率支持：8K 60Hz、4K 120H",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-007",
+      "intent": "spec",
+      "question": "HDMI 线的型号是什么？",
+      "answer_preview": "- [来源: manual_hdmi:型号] 绿联 8K HDMI 2.1 视频线｜型号：HD159\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为准。\n- [",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-008",
+      "intent": "spec",
+      "question": "HDMI 线能接 PS5 吗？",
+      "answer_preview": "- [来源: manual_hdmi:兼容设备] 绿联 8K HDMI 2.1 视频线｜兼容设备：电视、显示器、PS5、Xbox Series X/S、支持 HDMI 2.1 的显卡\n- [来源: manual_hdmi:带宽] 绿联 8K",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "HDMI-009",
+      "intent": "spec",
+      "question": "HDMI 线有多重？",
+      "answer_preview": "- [来源: manual_hdmi:重量] 绿联 8K HDMI 2.1 视频线｜重量：约 88g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P5X-001",
+      "intent": "spec",
+      "question": "P5 充电宝 30 分钟能给 iPhone 17 充多少电？",
+      "answer_preview": "- [来源: powerbank:快充速度] 绿联 P5 自带线充电宝 10000mAh｜快充速度：30 分钟为 iPhone 17 充约 58%\n- [来源: powerbank:最大输出] 绿联 P5 自带线充电宝 10000mAh｜最",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P5X-002",
+      "intent": "spec",
+      "question": "P5 充电宝支持双向快充吗？",
+      "answer_preview": "- [来源: powerbank:接口] 绿联 P5 自带线充电宝 10000mAh｜接口：USB-C 双向快充\n- [来源: powerbank:快充速度] 绿联 P5 自带线充电宝 10000mAh｜快充速度：30 分钟为 iPhone",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P5X-003",
+      "intent": "spec",
+      "question": "P5 充电宝能带上高铁吗？",
+      "answer_preview": "- [来源: powerbank:认证] 绿联 P5 自带线充电宝 10000mAh｜认证：新国标 3C 认证，可上飞机高铁\n- [来源: policy:充电宝携带规定] 额定能量不超过 100Wh 的充电宝可随身带上飞机，禁止托运；乘坐高",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "P5X-004",
+      "intent": "spec",
+      "question": "P5 充电宝的 BMS 智能管理有什么用？",
+      "answer_preview": "- [来源: powerbank:智能管理] 绿联 P5 自带线充电宝 10000mAh｜智能管理：BMS 智能管理，可通过绿联智联 APP 查看电池数据\n- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-001",
+      "intent": "policy",
+      "question": "购买耳机后不喜欢，可以七天无理由退吗？",
+      "answer_preview": "- [来源: policy:7 天无理由退货] 自签收日起 7 天内，商品保持完好、配件齐全且不影响二次销售的，可申请 7 天无理由退货；已激活或使用造成价值贬损的商品除外。\n- [来源: policy:退货运费] 质量问题产生的退换货运费",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-002",
+      "intent": "policy",
+      "question": "质量问题退货运费谁出？",
+      "answer_preview": "- [来源: policy:退货运费] 质量问题产生的退换货运费由商家承担；7 天无理由退货的寄回运费由买家承担，若购买了运费险则按保险规则理赔。\n- [来源: policy:7 天无理由退货] 自签收日起 7 天内，商品保持完好、配件齐全",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-003",
+      "intent": "policy",
+      "question": "下单后多久发货？",
+      "answer_preview": "- [来源: policy:发货时效] 现货订单在付款后 48 小时内发出，大促期间可能延长至 72 小时，具体以订单页显示为准。\n- [来源: manual:续航时间] HiTune T3 真无线降噪蓝牙耳机｜续航时间：单次播放音乐约 7",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-004",
+      "intent": "policy",
+      "question": "怎么查询物流？",
+      "answer_preview": "- [来源: policy:物流查询] 订单发货后可在订单详情页查看物流公司和运单号，也可联系在线客服查询物流进度。\n- [来源: manual_x6:佩戴方式] 绿联 HiTune X6 开放式运动蓝牙耳机｜佩戴方式：开放式挂耳不入耳佩戴",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-005",
+      "intent": "policy",
+      "question": "买完手机降价了可以保价吗？",
+      "answer_preview": "- [来源: policy:价保规则] 签收后 30 天内，同一商品在官方旗舰店降价的可申请价保，返还差价；限时秒杀、直播间专享价和优惠券不参与价保。\n- [来源: manual_p3:磁吸使用] 绿联 P3 磁吸无线充电宝 5000mAh",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-006",
+      "intent": "policy",
+      "question": "可以开增值税专用发票吗？",
+      "answer_preview": "- [来源: policy:发票类型] 支持开具电子普通发票和增值税专用发票，抬头和税号需在下单时填写或联系客服补开。\n- [来源: policy:发票开具] 订单确认收货后可申请开票，电子发票一般在申请后 1 个工作日内发送到预留邮箱。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-007",
+      "intent": "policy",
+      "question": "电子发票多久能收到？",
+      "answer_preview": "- [来源: policy:发票开具] 订单确认收货后可申请开票，电子发票一般在申请后 1 个工作日内发送到预留邮箱。\n- [来源: policy:发票类型] 支持开具电子普通发票和增值税专用发票，抬头和税号需在下单时填写或联系客服补开。\n",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-008",
+      "intent": "policy",
+      "question": "退款多久到账？",
+      "answer_preview": "- [来源: policy:退款到账] 退货签收并质检通过后，退款一般在 1-3 个工作日内原路退回，具体到账时间以支付渠道为准。\n- [来源: policy:7 天退换] 自签收日起 7 天内（含第 7 天），产品出现非人为损坏的性能故障",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-009",
+      "intent": "policy",
+      "question": "换货流程是什么？",
+      "answer_preview": "- [来源: policy:换货流程] 在订单页选择换货并填写原因，寄回商品后由质检确认，符合条件会在 48 小时内发出同型号同规格新品。\n- [来源: policy:15 天换货] 自签收日起第 8 天至第 15 天（含第 15 天），产",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-010",
+      "intent": "policy",
+      "question": "人为损坏能免费维修吗？",
+      "answer_preview": "- [来源: policy:维修方式] 保修期内非人为性能故障可免费维修；人为损坏、进液、私自拆修不在免费保修范围内，可付费维修。\n- [来源: policy:7 天退换] 自签收日起 7 天内（含第 7 天），产品出现非人为损坏的性能故障",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-011",
+      "intent": "policy",
+      "question": "收到货发现包装破损怎么办？",
+      "answer_preview": "- [来源: policy:包装破损] 签收时发现外包装严重破损，请拍照并拒收，或签收后 24 小时内联系客服补发。\n- [来源: manual_gan65:包装清单] 绿联 65W 氮化镓充电器｜充电器、说明书、保修卡、包装盒\n- [来源",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-012",
+      "intent": "policy",
+      "question": "客服几点下班？",
+      "answer_preview": "- [来源: policy:客服时间] 在线客服服务时间为每天 9:00-22:00，售后问题可在订单页提交售后工单。\n- [来源: faq:蓝牙版本] HiTune T3 蓝牙版本 5.3。\n- [来源: policy:包装破损] 签收时",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-013",
+      "intent": "policy",
+      "question": "充电宝可以托运吗？",
+      "answer_preview": "- [来源: policy:充电宝携带规定] 额定能量不超过 100Wh 的充电宝可随身带上飞机，禁止托运；乘坐高铁时需遵守铁路部门对充电宝容量和数量的规定。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-014",
+      "intent": "policy",
+      "question": "签收后第十天发现坏了，还能换吗？",
+      "answer_preview": "- [来源: policy:包装破损] 签收时发现外包装严重破损，请拍照并拒收，或签收后 24 小时内联系客服补发。\n- [来源: policy:15 天换货] 自签收日起第 8 天至第 15 天（含第 15 天），产品出现非人为损坏的性能",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-015",
+      "intent": "policy",
+      "question": "保修需要提供哪些凭证？",
+      "answer_preview": "- [来源: policy:保修凭证] 产品保修卡、销售票据、主机机身 SN 码是产品保修服务凭证。\n- [来源: manual:包装清单] HiTune T3 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞、USB-C 充电线、说明书、保修卡、包",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-016",
+      "intent": "policy",
+      "question": "65W 充电器保修多久？",
+      "answer_preview": "- [来源: manual_gan65:保修] 绿联 65W 氮化镓充电器｜保修：1 年\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线材保修期为",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "POL-017",
+      "intent": "policy",
+      "question": "确认收货后怎么开发票？",
+      "answer_preview": "- [来源: policy:发票开具] 订单确认收货后可申请开票，电子发票一般在申请后 1 个工作日内发送到预留邮箱。\n- [来源: policy:发票类型] 支持开具电子普通发票和增值税专用发票，抬头和税号需在下单时填写或联系客服补开。\n",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-001",
+      "intent": "spec",
+      "question": "那它降噪深度是多少？",
+      "answer_preview": "- [来源: faq:T5 降噪深度] HiTune T5 的 ANC 主动降噪深度为 42dB。\n- [来源: manual_t5:降噪] 绿联 HiTune T5 真无线降噪蓝牙耳机｜降噪：ANC 主动降噪，降噪深度 42dB\n- [来",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-002",
+      "intent": "spec",
+      "question": "那它支持哪些音频编码？",
+      "answer_preview": "- [来源: manual_t5:音频解析] 绿联 HiTune T5 真无线降噪蓝牙耳机｜音频解析：AAC、SBC、LDAC\n- [来源: manual_t5:包装清单] 绿联 HiTune T5 真无线降噪蓝牙耳机｜耳机、充电盒、耳塞（",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-003",
+      "intent": "spec",
+      "question": "那它能同时连接两台设备吗？",
+      "answer_preview": "- [来源: faq:T5 多点连接] HiTune T5 支持蓝牙多点连接，可同时连接两台设备。\n- [来源: manual_t5:蓝牙多点连接] 绿联 HiTune T5 真无线降噪蓝牙耳机｜蓝牙多点连接：支持同时连接两台设备\n- [来",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-004",
+      "intent": "spec",
+      "question": "那它能戴着游泳吗？",
+      "answer_preview": "- [来源: manual_x6:防水等级] 绿联 HiTune X6 开放式运动蓝牙耳机｜防水等级：IPX5 生活防水（IPX5 为防喷水等级，不可游泳或泡水）\n- [来源: faq:X6 防水等级] HiTune X6 支持 IPX5 ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-005",
+      "intent": "spec",
+      "question": "那它续航多久？",
+      "answer_preview": "- [来源: manual_x6:续航时间] 绿联 HiTune X6 开放式运动蓝牙耳机｜续航时间：单次播放音乐约 10 小时，搭配充电盒约 40 小时\n- [来源: faq:X6 续航时间] HiTune X6 单次播放音乐约 10 小",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-006",
+      "intent": "spec",
+      "question": "那它有多重？",
+      "answer_preview": "- [来源: manual_p3:净重] 绿联 P3 磁吸无线充电宝 5000mAh｜净重：137g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-007",
+      "intent": "spec",
+      "question": "那它能带上飞机吗？",
+      "answer_preview": "- [来源: manual_p3:认证] 绿联 P3 磁吸无线充电宝 5000mAh｜认证：新国标 3C 认证，可上飞机高铁\n- [来源: faq:P3 上飞机] P3 额定能量 19.25Wh，通过 3C 认证，可随身带上飞机。\n- [来",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-008",
+      "intent": "spec",
+      "question": "那它有几个接口？",
+      "answer_preview": "- [来源: manual_gan65:接口] 绿联 65W 氮化镓充电器｜接口：2 个 USB-C + 1 个 USB-A\n- [来源: manual_gan65:功率分配] 绿联 65W 氮化镓充电器｜功率分配：单口最高 65W，多口同",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-009",
+      "intent": "policy",
+      "question": "那它保修多久？",
+      "answer_preview": "- [来源: manual_gan100:保修] 绿联 100W 氮化镓充电器｜保修：1 年\n- [来源: policy:保修期限] 绿联蓝牙耳机（HiTune T3/T5/X6）整机保修期为 12 个月；充电器、扩展坞、HDMI 线材保修",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-010",
+      "intent": "spec",
+      "question": "那它能边用边充吗？",
+      "answer_preview": "- [来源: manual_dock:供电] 绿联 10 合 1 USB-C 扩展坞｜供电：USB-C PD 100W 输入（扩展坞自身占用约 15W）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-011",
+      "intent": "spec",
+      "question": "那它兼容 Mac 吗？",
+      "answer_preview": "- [来源: manual_dock:兼容系统] 绿联 10 合 1 USB-C 扩展坞｜兼容系统：Windows、macOS、Linux、部分 Android 设备",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-012",
+      "intent": "spec",
+      "question": "那它支持 8K 吗？",
+      "answer_preview": "- [来源: manual_hdmi:分辨率支持] 绿联 8K HDMI 2.1 视频线｜分辨率支持：8K 60Hz、4K 120Hz、2K 144Hz\n- [来源: faq:HDMI 线 8K 条件] HDMI 线｜HDMI 视频线支持 ",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-013",
+      "intent": "spec",
+      "question": "那 T5 呢，降噪深度是多少？",
+      "answer_preview": "- [来源: faq:T5 降噪深度] HiTune T5 的 ANC 主动降噪深度为 42dB。\n- [来源: manual_t5:降噪] 绿联 HiTune T5 真无线降噪蓝牙耳机｜降噪：ANC 主动降噪，降噪深度 42dB\n- [来",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-014",
+      "intent": "spec",
+      "question": "那 P3 有多重？",
+      "answer_preview": "- [来源: manual_p3:净重] 绿联 P3 磁吸无线充电宝 5000mAh｜净重：137g",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-015",
+      "intent": "spec",
+      "question": "那它是什么品牌？",
+      "answer_preview": "- [来源: manual:品牌] HiTune T3 真无线降噪蓝牙耳机｜品牌：UGREEN 绿联\n- [来源: faq:蓝牙版本] HiTune T3 蓝牙版本 5.3。\n- [来源: manual:蓝牙版本] HiTune T3 真无",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "MT2-016",
+      "intent": "price",
+      "question": "那它多少钱？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：299 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-001",
+      "intent": "spec",
+      "question": "HiTune T5 能游泳时戴吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-002",
+      "intent": "spec",
+      "question": "HiTune T3 支持无线充电吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-003",
+      "intent": "spec",
+      "question": "P5 充电宝支持无线充电吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-004",
+      "intent": "spec",
+      "question": "P3 充电宝能防水吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-005",
+      "intent": "spec",
+      "question": "65W 充电器支持无线充电吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-006",
+      "intent": "spec",
+      "question": "100W 充电器能当充电宝用吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-007",
+      "intent": "spec",
+      "question": "扩展坞支持雷电 4 吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-008",
+      "intent": "spec",
+      "question": "HDMI 线支持无线投屏吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-009",
+      "intent": "spec",
+      "question": "HiTune T3 支持记忆棉耳塞吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "OOS2-010",
+      "intent": "spec",
+      "question": "HiTune X6 支持 LDAC 吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "CHAT-001",
+      "intent": "unknown",
+      "question": "今天北京天气怎么样？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "CHAT-002",
+      "intent": "unknown",
+      "question": "帮我写一首关于春天的诗。",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "CHAT-003",
+      "intent": "unknown",
+      "question": "你是谁？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "CHAT-004",
+      "intent": "unknown",
+      "question": "明天会下雨吗？",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "CHAT-005",
+      "intent": "unknown",
+      "question": "讲个笑话吧。",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "CHAT-006",
+      "intent": "unknown",
+      "question": "帮我翻译一句英文。",
+      "answer_preview": "抱歉，我目前无法回答这个问题。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-006",
+      "intent": "price",
+      "question": "100W 充电器多少钱？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：249 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-007",
+      "intent": "price",
+      "question": "P3 充电宝多少钱？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：169 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-008",
+      "intent": "price",
+      "question": "扩展坞多少钱？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：399 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "TOOL-009",
+      "intent": "price",
+      "question": "HDMI 线多少钱？",
+      "answer_preview": "- [来源: 价格工具(mock)] 参考价格：79 元（演示用 mock 数据，实际以下单页为准）",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "C-004",
+      "intent": "complaint",
+      "question": "HiTune T5 刚买就坏了，我要退货。",
+      "answer_preview": "已为您转接人工客服，请稍候（将保留当前对话上下文）。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "C-005",
+      "intent": "complaint",
+      "question": "P3 充电宝充不进电，我要投诉。",
+      "answer_preview": "已为您转接人工客服，请稍候（将保留当前对话上下文）。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "C-006",
+      "intent": "complaint",
+      "question": "你们客服态度太差了。",
+      "answer_preview": "已为您转接人工客服，请稍候（将保留当前对话上下文）。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "C-007",
+      "intent": "complaint",
+      "question": "东西不想要了，给我退了吧。",
+      "answer_preview": "已为您转接人工客服，请稍候（将保留当前对话上下文）。",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-005",
+      "intent": "recommend",
+      "question": "推荐一款 300 元以内的耳机",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 HiTune T5 真无线降噪蓝牙耳机（参考价 299 元，在您的预算 300 元内），特点：42dB 降噪、LDAC、双设备连接、32 小时续航",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-006",
+      "intent": "recommend",
+      "question": "推荐一款适合跑步的耳机",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 HiTune X6 开放式运动蓝牙耳机（参考价 259 元），特点：开放式不入耳、IPX5 防水、40 小时续航",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-007",
+      "intent": "recommend",
+      "question": "推荐一款支持 LDAC 的耳机",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 HiTune T5 真无线降噪蓝牙耳机（参考价 299 元），特点：42dB 降噪、LDAC、双设备连接、32 小时续航",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-008",
+      "intent": "recommend",
+      "question": "推荐一款 200 元以内的充电宝",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 P3 磁吸无线充电宝 5000mAh（参考价 169 元，在您的预算 200 元内），特点：15W 磁吸、5000mAh、可上飞机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-009",
+      "intent": "recommend",
+      "question": "推荐一款磁吸充电宝",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 P3 磁吸无线充电宝 5000mAh（参考价 169 元），特点：15W 磁吸、5000mAh、可上飞机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-010",
+      "intent": "recommend",
+      "question": "推荐一款能带上飞机的充电宝",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 P5 自带线充电宝 10000mAh（参考价 129 元），特点：10000mAh、22.5W 快充、可上飞机",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-011",
+      "intent": "recommend",
+      "question": "推荐一款能充笔记本的充电器",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 100W 氮化镓充电器（参考价 249 元），特点：100W 快充、3C1A、可充笔记本",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-012",
+      "intent": "recommend",
+      "question": "推荐一款便宜的耳机",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 HiTune T3 真无线降噪蓝牙耳机（参考价 199 元），特点：ANC 降噪、单只 4.3g、7 小时续航",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-013",
+      "intent": "recommend",
+      "question": "推荐一款 150 元以内的充电器",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 65W 氮化镓充电器（参考价 139 元，在您的预算 150 元内），特点：65W 快充、2C1A、可折叠插脚",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-014",
+      "intent": "recommend",
+      "question": "推荐一款 4K 扩展坞",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 10 合 1 USB-C 扩展坞（参考价 399 元），特点：4K 60Hz、千兆网口、PD 100W",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-015",
+      "intent": "recommend",
+      "question": "推荐一款 8K 视频线",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 8K HDMI 2.1 视频线（参考价 79 元），特点：8K 60Hz、48Gbps、2 米",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-016",
+      "intent": "recommend",
+      "question": "现在有几款充电器",
+      "answer_preview": "- [来源: 商品目录] 目前共有 2 款充电器：绿联 65W 氮化镓充电器、绿联 100W 氮化镓充电器",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    },
+    {
+      "id": "REC-017",
+      "intent": "recommend",
+      "question": "预算 300 元，推荐一款适合运动的耳机",
+      "answer_preview": "- [来源: 商品目录] 推荐：绿联 HiTune X6 开放式运动蓝牙耳机（参考价 259 元，在您的预算 300 元内），特点：开放式不入耳、IPX5 防水、40 小时续航",
+      "keyword": {
+        "passed": true,
+        "missing": [],
+        "forbidden": [],
+        "citation_ok": true
+      },
+      "llm": null,
+      "passed": true
+    }
+  ]
+}

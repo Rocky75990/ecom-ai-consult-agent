@@ -1,5 +1,7 @@
 # 评测方法与结果
 
+> 注：本页记录的是 v5.3 的 **112 条**正式评测；v5.4 起评测集已扩至 257 条，最新离线存档见 `docs/evals/`（口径说明见 README「评测结果」段）。
+
 ## 1. 评测集
 
 - `eval/cases.json`：**112 条**用例，覆盖 spec / policy / price / complaint / recommend / unknown 六类意图；

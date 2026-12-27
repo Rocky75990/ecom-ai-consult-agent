@@ -23,13 +23,32 @@ from env import load_env  # noqa: E402
 load_env()
 
 
-def evaluate(retriever, cases, top_k=5):
+def evaluate(retriever, cases, top_k=5, catalog=None):
+    """检索评测；传入 catalog 时先用与 Agent 相同的指代消解/短型号补全 query。"""
+    from catalog import filter_docs_for_item, resolve_query
+
     rows = []
     for c in cases:
         gold = c.get("gold_docs", [])
         if not gold:
             continue
-        docs = retriever.search(c["question"], top_k)
+        query = c.get("retrieval_query") or c["question"]
+        item = None
+        allowed = None
+        if catalog and not c.get("retrieval_query"):
+            query, item = resolve_query(c["question"], c.get("history"), catalog)
+            if item and item.get("source"):
+                # 与生产 Agent 一致：多商品语料下只检索当前商品说明书 + FAQ + 政策。
+                allowed = {item["source"], "faq", "policy"}
+        candidate_k = max(top_k, 12)
+        if allowed is not None:
+            try:
+                docs = retriever.search(query, candidate_k, allowed_sources=allowed)
+            except TypeError:  # 兼容旧/测试用 retriever（无 metadata filter）
+                docs = retriever.search(query, candidate_k)
+            docs = filter_docs_for_item(docs, item)[:top_k]
+        else:
+            docs = retriever.search(query, top_k)
         retrieved_ids = [d["doc_id"] for d in docs]
         inter = set(gold) & set(retrieved_ids)
         recall = len(inter) / len(gold)
@@ -83,7 +102,8 @@ def main():
     cases = json.loads((HERE / "cases.json").read_text(encoding="utf-8"))
 
     print(f"embedding={emb.name}  fusion={retriever.mode}  切片={bm25.count()}")
-    summarize(evaluate(retriever, cases, top_k=rc.get("top_k", 5)))
+    summarize(evaluate(retriever, cases, top_k=rc.get("top_k", 5),
+                       catalog=config.get("catalog")))
 
 
 if __name__ == "__main__":

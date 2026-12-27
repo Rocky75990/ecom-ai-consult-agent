@@ -31,7 +31,12 @@ jobs:
           python-version: "3.11"
 
       - name: 安装依赖（CI 只装轻量依赖，不装 torch/bge-m3）
-        run: pip install pytest numpy
+        run: >
+          pip install pytest numpy fastapi "uvicorn[standard]" redis fakeredis
+          faiss-cpu langgraph langgraph-checkpoint-sqlite pymysql
+
+      - name: 数据集 / 测评集体检
+        run: python eval/dataset_stats.py
 
       - name: 单元测试（pytest）
         run: pytest tests -q
@@ -42,4 +47,5 @@ jobs:
           RERANK_PROVIDER: none
           EVAL_MIN_INTENT_RATE: "100"
           EVAL_MIN_ANSWER_RATE: "100"
+          EVAL_MIN_RECALL: "0.95"
         run: python eval/run.py --judge keyword --mock --ci

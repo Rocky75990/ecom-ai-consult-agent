@@ -29,8 +29,151 @@
     "value": "199 元"
   },
   "catalog": [
-    {"name": "绿联 HiTune T3 蓝牙耳机", "price": 199, "category": "耳机", "tags": ["ANC 降噪", "单只 4.3g", "7 小时续航"]},
-    {"name": "绿联 P5 充电宝", "price": 129, "category": "充电宝", "tags": ["10000mAh", "22.5W 快充", "可上飞机"]}
+    {
+      "name": "绿联 HiTune T3 真无线降噪蓝牙耳机",
+      "price": 199,
+      "category": "耳机",
+      "source": "manual",
+      "aliases": [
+        "HiTune T3",
+        "T3",
+        "WS106"
+      ],
+      "tags": [
+        "ANC 降噪",
+        "单只 4.3g",
+        "7 小时续航"
+      ]
+    },
+    {
+      "name": "绿联 HiTune T5 真无线降噪蓝牙耳机",
+      "price": 299,
+      "category": "耳机",
+      "source": "manual_t5",
+      "aliases": [
+        "HiTune T5",
+        "T5",
+        "WS209"
+      ],
+      "tags": [
+        "42dB 降噪",
+        "LDAC",
+        "双设备连接",
+        "32 小时续航"
+      ]
+    },
+    {
+      "name": "绿联 HiTune X6 开放式运动蓝牙耳机",
+      "price": 259,
+      "category": "耳机",
+      "source": "manual_x6",
+      "aliases": [
+        "HiTune X6",
+        "X6",
+        "WS320"
+      ],
+      "tags": [
+        "开放式不入耳",
+        "IPX5 防水",
+        "40 小时续航"
+      ]
+    },
+    {
+      "name": "绿联 P5 自带线充电宝 10000mAh",
+      "price": 129,
+      "category": "充电宝",
+      "source": "powerbank",
+      "aliases": [
+        "P5",
+        "PB549"
+      ],
+      "tags": [
+        "10000mAh",
+        "22.5W 快充",
+        "可上飞机"
+      ]
+    },
+    {
+      "name": "绿联 P3 磁吸无线充电宝 5000mAh",
+      "price": 169,
+      "category": "充电宝",
+      "source": "manual_p3",
+      "aliases": [
+        "P3",
+        "PB508"
+      ],
+      "tags": [
+        "15W 磁吸",
+        "5000mAh",
+        "可上飞机"
+      ]
+    },
+    {
+      "name": "绿联 65W 氮化镓充电器",
+      "price": 139,
+      "category": "充电器",
+      "source": "manual_gan65",
+      "aliases": [
+        "65W 充电器",
+        "65W 氮化镓",
+        "CD265"
+      ],
+      "tags": [
+        "65W 快充",
+        "2C1A",
+        "可折叠插脚"
+      ]
+    },
+    {
+      "name": "绿联 100W 氮化镓充电器",
+      "price": 249,
+      "category": "充电器",
+      "source": "manual_gan100",
+      "aliases": [
+        "100W 充电器",
+        "100W 氮化镓",
+        "CD226"
+      ],
+      "tags": [
+        "100W 快充",
+        "3C1A",
+        "可充笔记本"
+      ]
+    },
+    {
+      "name": "绿联 10 合 1 USB-C 扩展坞",
+      "price": 399,
+      "category": "扩展坞",
+      "source": "manual_dock",
+      "aliases": [
+        "扩展坞",
+        "USB-C 扩展坞",
+        "CM498",
+        "10 合 1 扩展坞"
+      ],
+      "tags": [
+        "4K 60Hz",
+        "千兆网口",
+        "PD 100W"
+      ]
+    },
+    {
+      "name": "绿联 8K HDMI 2.1 视频线",
+      "price": 79,
+      "category": "数据线",
+      "source": "manual_hdmi",
+      "aliases": [
+        "HDMI 线",
+        "HDMI 2.1",
+        "HD159",
+        "8K 视频线"
+      ],
+      "tags": [
+        "8K 60Hz",
+        "48Gbps",
+        "2 米"
+      ]
+    }
   ],
   "memory": {
     "max_context_tokens": 800
