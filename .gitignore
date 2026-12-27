@@ -34,3 +34,6 @@ web/.npm-cache/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# ---------- ÁÙÊ±Ä¿Â¼ ----------
+tmp*/
