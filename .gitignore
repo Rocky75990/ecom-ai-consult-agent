@@ -1,0 +1,36 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ---------- 密钥 / 本地环境 ----------
+.env
+.env.local
+*.local.json
+
+# ---------- 运行时生成的数据 ----------
+*.db
+*.db-journal
+knowledge.db
+sessions.db
+checkpoints.db
+demo_sessions.db
+
+# ---------- 评测产物 / 缓存 ----------
+eval/results/
+.cache/
+
+# ---------- 前端 ----------
+web/node_modules/
+web/dist/
+web/.npm-cache/
+
+# ---------- IDE / OS ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

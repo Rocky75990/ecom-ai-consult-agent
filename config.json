@@ -1,0 +1,59 @@
+{
+  "llm": {
+    "chat_completions_url": "https://api.deepseek.com/chat/completions",
+    "api_key": "",
+    "model": "deepseek-chat"
+  },
+  "retrieval": {
+    "top_k": 5,
+    "k1": 1.5,
+    "b": 0.75,
+    "alpha": 0.7,
+    "cand_k": 12,
+    "vectorstore": {
+      "provider": "faiss"
+    }
+  },
+  "embedding": {
+    "provider": "local",
+    "model": "BAAI/bge-m3"
+  },
+  "rerank": {
+    "provider": "llm",
+    "model": "deepseek-chat",
+    "url": "https://api.deepseek.com/chat/completions",
+    "api_key": "",
+    "threshold": 0.5
+  },
+  "price": {
+    "value": "199 元"
+  },
+  "catalog": [
+    {"name": "绿联 HiTune T3 蓝牙耳机", "price": 199, "category": "耳机", "tags": ["ANC 降噪", "单只 4.3g", "7 小时续航"]},
+    {"name": "绿联 P5 充电宝", "price": 129, "category": "充电宝", "tags": ["10000mAh", "22.5W 快充", "可上飞机"]}
+  ],
+  "memory": {
+    "max_context_tokens": 800
+  },
+  "cache": {
+    "provider": "redis",
+    "url": "redis://localhost:6379/0",
+    "session_ttl": 3600,
+    "l1_size": 256
+  },
+  "store": {
+    "provider": "sqlite",
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "root",
+    "password": "",
+    "database": "ecom"
+  },
+  "mq": {
+    "provider": "memory",
+    "enabled": false
+  },
+  "observability": {
+    "provider": "none"
+  }
+}

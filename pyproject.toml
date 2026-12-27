@@ -1,0 +1,34 @@
+[project]
+name = "ecom-ai-consult-agent"
+version = "1.0.0"
+description = "电商 AI 咨询平台：RAG 混合检索 + 多 Agent + 评测/数据中台 + React 前端"
+requires-python = ">=3.9"
+dependencies = [
+    "sentence-transformers>=5.1.2",
+    "langgraph>=0.2.0",
+    "langgraph-checkpoint-sqlite>=2.0.0",
+    "fastapi>=0.128.8",
+    "uvicorn>=0.39.0",
+    "redis>=7.0.1",
+    "fakeredis>=2.41.0",
+    "faiss-cpu>=1.13.0",
+    "pymysql>=1.2.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+kafka = [
+    "confluent-kafka>=2.0.0",
+]
+milvus = [
+    "pymilvus>=2.4.0",
+]
+observability = [
+    "langfuse>=2.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

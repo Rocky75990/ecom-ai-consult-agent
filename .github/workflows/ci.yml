@@ -1,0 +1,45 @@
+# CI：单测 + 前端构建 + 评测门禁
+# - 单测：pytest（本机无 pytest 时可跑 `python tests/run_tests.py`，用例兼容）
+# - 前端：npm ci + tsc 类型检查 + vite build
+# - 评测门禁：EMBEDDING_PROVIDER=none + mock 的离线基线（CI 无 DeepSeek key / bge-m3 缓存，
+#   走项目自带的优雅降级：纯 BM25 + MockLLM + 关键词判官单轨）
+#   阈值通过环境变量调节（EVAL_MIN_INTENT_RATE / EVAL_MIN_ANSWER_RATE / EVAL_MIN_RECALL）
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: 前端构建（类型检查 + Vite）
+        working-directory: web
+        run: npm ci --no-audit --no-fund && npm run build
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 安装依赖（CI 只装轻量依赖，不装 torch/bge-m3）
+        run: pip install pytest numpy
+
+      - name: 单元测试（pytest）
+        run: pytest tests -q
+
+      - name: 评测门禁（离线基线：纯 BM25 + Mock + 关键词判官）
+        env:
+          EMBEDDING_PROVIDER: none
+          RERANK_PROVIDER: none
+          EVAL_MIN_INTENT_RATE: "100"
+          EVAL_MIN_ANSWER_RATE: "100"
+        run: python eval/run.py --judge keyword --mock --ci
